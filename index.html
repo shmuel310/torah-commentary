@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Book of Genesis: Complete 12-Parashah Interlinear Commentary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Noto+Serif+Hebrew:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/*
+ * Design Taste Frontend · Dials: DESIGN_VARIANCE=7, MOTION_INTENSITY=3, VISUAL_DENSITY=4
+ * Design Read: Scholarly biblical monograph and interlinear study edition. Swiss-editorial asymmetric
+ * typography on neutral Zinc-50 paper (#FAFAF9), singular archival terracotta accent (#9A3412 / #7C2D12),
+ * Fraunces + Instrument Serif + Outfit + Noto Serif Hebrew + JetBrains Mono, muted ink-wash interlinear
+ * grammar highlights (zero purple/neon), zero em-dashes, zero 3-card grids, zero JavaScript.
+ */
+
+:root {
+  --paper: #FAFAF9;
+  --surface: #F4F4F5;
+  --band: #F4F4F5;
+  --ink: #18181B;
+  --ink2: #3F3F46;
+  --mute: #52525B;
+  --hair: #E4E4E7;
+  --hair-strong: #27272A;
+  --accent: #9A3412;
+  --accent-text: #7C2D12;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Fraunces', serif;
+  font-optical-sizing: auto;
+  font-size: 17.5px;
+  line-height: 1.76;
+}
+
+/* Sticky Editorial Chapter Rail (Zero-JS smooth jump nav) */
+.chapter-rail {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 250, 249, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--hair);
+  padding: 12px clamp(24px, 9vw, 112px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.rail-brand {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.01em;
+}
+
+.rail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rail-links a {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--mute);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1.5px solid transparent;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.rail-links a:hover {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent);
+}
+
+.page {
+  padding: 64px clamp(24px, 9vw, 112px) 104px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 28px;
+}
+
+.col-12 { grid-column: 1 / -1; }
+.col-10 { grid-column: 1 / span 10; }
+.col-9  { grid-column: 1 / span 9; }
+.col-8  { grid-column: 1 / span 8; }
+.col-4  { grid-column: 9 / span 4; }
+
+.measure {
+  max-width: 64ch;
+}
+
+/* Asymmetric Hero Layout (DESIGN_VARIANCE=7) */
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: 32px 44px;
+  align-items: end;
+  padding-bottom: 44px;
+  border-bottom: 1px solid var(--hair-strong);
+}
+
+h1 {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  font-size: clamp(54px, 6.4vw, 94px);
+  line-height: 0.99;
+  letter-spacing: -0.025em;
+  margin: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.deck {
+  font-family: 'Outfit', sans-serif;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--ink2);
+  margin: 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--accent);
+}
+
+h2 {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  font-size: clamp(36px, 3.8vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  margin: 0 0 12px;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+h3 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+  margin: 36px 0 14px;
+  color: var(--ink);
+}
+
+p {
+  margin: 0 0 18px;
+  color: var(--ink2);
+}
+
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.he {
+  font-family: 'Noto Serif Hebrew', 'SBL Hebrew', 'Ezra SIL', 'Cardo', serif;
+  font-size: 1.14em;
+  color: var(--ink);
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-feature-settings: "mark" 1, "mkmk" 1, "ccmp" 1;
+}
+
+.vref {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  font-size: 13.5px;
+  color: var(--accent-text);
+  margin-right: 8px;
+}
+
+.part-subtitle {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0 0 28px;
+}
+
+.sec {
+  margin-top: 104px;
+  padding-top: 38px;
+  border-top: 1px solid var(--hair);
+  scroll-margin-top: 68px;
+}
+
+/* Opening Intro & Asymmetric Reading Index */
+.intro-split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 44px;
+  margin-top: 40px;
+  align-items: start;
+}
+
+.toc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--hair-strong);
+}
+
+.toc-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--hair);
+  font-family: 'Outfit', sans-serif;
+  font-size: 14.5px;
+}
+
+.toc-list a {
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.toc-list a:hover {
+  color: var(--accent-text);
+}
+
+.toc-ref {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--mute);
+  white-space: nowrap;
+}
+
+/* Archival Interlinear Grammar & Clue Legend (Zero Purple, Muted Ink-Wash Tints) */
+.legend-strip {
+  margin: 44px 0 8px;
+  padding: 22px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.legend-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.legend-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px 20px;
+}
+
+.legend-item {
+  font-family: 'Outfit', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--mute);
+}
+
+.legend-swatch {
+  display: inline-block;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+
+.hl {
+  padding: 1px 3px;
+  border-radius: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+/* Muted Archival Palette (<65% saturation, AAA >= 7:1 contrast, zero purple) */
+.c-way  { background: #EEF3F7; color: #1E3A5F; border-bottom-color: #3B628C; }
+.c-disj { background: #EDF5F0; color: #14532D; border-bottom-color: #2E7D52; }
+.c-vol  { background: #FBF4E8; color: #78350F; border-bottom-color: #B4691E; }
+.c-stem { background: #F5EFEA; color: #4A2C2A; border-bottom-color: #8B5E52; }
+.c-clue { background: #FBF0EC; color: #7C2D12; border-bottom-color: #B84A24; }
+
+/* Interlinear Reading Block */
+.hebrew-block {
+  margin: 26px 0 42px;
+  padding: 22px 0 12px;
+  border-top: 2px solid var(--hair-strong);
+  border-bottom: 1px solid var(--hair);
+}
+
+.hebrew-meta {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0 0 16px;
+}
+
+.interlinear-list {
+  margin-top: 8px;
+}
+
+.il-row {
+  padding: 15px 12px;
+  margin: 0 -12px;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 4px;
+  transition: background-color 0.16s ease;
+}
+
+.il-row:hover {
+  background-color: rgba(244, 244, 245, 0.72);
+}
+
+.il-row:last-child {
+  border-bottom: none;
+}
+
+.il-he {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Noto Serif Hebrew', 'SBL Hebrew', 'Ezra SIL', 'Cardo', serif;
+  font-size: 22px;
+  line-height: 2.25;
+  font-feature-settings: "mark" 1, "mkmk" 1, "ccmp" 1;
+  text-rendering: optimizeLegibility;
+  color: var(--ink);
+  margin: 0 0 6px;
+  overflow: visible;
+}
+
+.il-en {
+  font-family: 'Fraunces', serif;
+  font-size: 15.5px;
+  line-height: 1.58;
+  color: var(--ink2);
+  margin: 0;
+}
+
+.vnum {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-text);
+  margin-left: 8px;
+}
+
+.il-vnum {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-text);
+  margin-right: 10px;
+}
+
+.il-note {
+  font-family: 'Outfit', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.52;
+  color: var(--mute);
+  margin: 7px 0 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--accent);
+}
+
+/* Instant Zero-JS Pure-CSS Word Parsing Popover (Spring-like opacity/translate transition) */
+.hw {
+  position: relative;
+  display: inline-block;
+  cursor: help;
+  border-radius: 3px;
+  transition: background-color 0.14s ease;
+}
+
+.hw:hover {
+  background-color: rgba(154, 52, 18, 0.10);
+}
+
+.hw[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  opacity: 0;
+  visibility: hidden;
+  direction: ltr;
+  text-align: left;
+  white-space: pre-line;
+  width: max-content;
+  max-width: 295px;
+  padding: 10px 13px;
+  background: #18181B;
+  color: #FAFAF9;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.5;
+  border: 1px solid #3F3F46;
+  border-radius: 6px;
+  box-shadow: 0 12px 28px rgba(24, 24, 27, 0.24);
+  z-index: 100;
+  pointer-events: none;
+  transition: opacity 0.14s ease, transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.14s ease;
+}
+
+.hw[data-tip]::before {
+  content: "";
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  opacity: 0;
+  visibility: hidden;
+  border: 6px solid transparent;
+  border-top-color: #18181B;
+  z-index: 101;
+  pointer-events: none;
+  transition: opacity 0.14s ease, transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.14s ease;
+}
+
+.hw[data-tip]:hover::after,
+.hw[data-tip]:hover::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Verse-by-Verse Exposition Asymmetric Split */
+.commentary-split {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: 48px;
+  align-items: start;
+  margin-top: 32px;
+}
+
+.marginalia {
+  border-top: 2px solid var(--hair-strong);
+  padding-top: 18px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--mute);
+}
+
+.marginalia h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 8px;
+}
+
+.marginalia p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--mute);
+  margin: 0 0 16px;
+}
+
+.marginalia-block {
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--hair);
+}
+
+.marginalia-block:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Theological Synthesis Pull Quote */
+blockquote.theology {
+  margin: 40px 0 28px;
+  padding: 6px 0 6px 26px;
+  border-left: 3px solid var(--accent);
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: clamp(20px, 2vw, 25px);
+  line-height: 1.46;
+  color: var(--ink);
+  max-width: 58ch;
+}
+
+/* Asymmetric Stacked Horizon Rows (Replaces 3-equal-column grid) */
+.horizons {
+  margin: 30px 0 8px;
+  border-top: 1px solid var(--hair);
+}
+
+.horizon-item {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--hair);
+  align-items: baseline;
+}
+
+.horizon-item h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-text);
+  margin: 0;
+}
+
+.horizon-item p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: var(--ink2);
+  margin: 0;
+}
+
+/* Full-Bleed Closing Synthesis Band (max 1) */
+.full-band {
+  margin: 96px calc(-1 * clamp(24px, 9vw, 112px)) 0;
+  padding: 68px clamp(24px, 9vw, 112px);
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+ol.sources-list {
+  font-family: 'Outfit', sans-serif;
+  padding-left: 22px;
+  margin: 18px 0 0;
+  font-size: 14px;
+  line-height: 1.68;
+  color: var(--ink2);
+}
+
+ol.sources-list li {
+  margin-bottom: 9px;
+}
+
+@media (max-width: 960px) {
+  .hero-grid, .intro-split, .commentary-split, .horizon-item { grid-template-columns: 1fr; }
+  .legend-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .col-10, .col-9, .col-8, .col-4 { grid-column: 1 / -1; }
+}
+</style>
+</head>
+<body>
+<nav class="chapter-rail" aria-label="Genesis Portal">
+  <span class="rail-brand">The Book of Genesis · Complete 12-Parashah Commentary (50 Chapters, 1,533 Verses)</span>
+  <ul class="rail-links">
+    <li><a href="01-bereshit.html">01 Bereshit</a></li>
+    <li><a href="03-lech-lecha.html">03 Lech-Lecha</a></li>
+    <li><a href="06-toldot.html">06 Toldot</a></li>
+    <li><a href="08-vayishlach.html">08 Vayishlach</a></li>
+    <li><a href="09-vayeshev.html">09 Vayeshev</a></li>
+    <li><a href="12-vayechi.html">12 Vayechi</a></li>
+  </ul>
+</nav>
+<div class="page">
+
+  <header class="hero-grid">
+    <div>
+      <h1>The Book of Genesis: Complete Theological Commentary</h1>
+    </div>
+    <div>
+      <p class="deck">All 50 chapters, 12 weekly Parashot, 1,533 verses, and 21,978 hover-parsed Masoretic Hebrew words in one unified study edition. Grounded in <a href="https://www.sefaria.org/Genesis.1" target="_blank" rel="noopener noreferrer">Sefaria</a> and your NotebookLM biblical studies library, styled with Noto Serif Hebrew and archival interlinear syntax cues.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="intro-split">
+      <div class="measure">
+        <p>Organized around ten <em>toledot</em> ("generations") headings stretching from the cosmic sanctuary of Genesis 1 to Joseph's unburied coffin in Egypt (Genesis 50:26), the Book of Genesis tells one unbroken story: the Creator who orders chaos by speech narrows his redemptive blessing through one flawed covenant family so that all seventy nations of the earth may be blessed. Each of the twelve Parashah volumes below pairs the complete vocalized Hebrew and English interlinear with color-coded aspect and syntax cues, instant hover parsing on every Hebrew word, verse-by-verse exposition, marginalia on major cruxes, and unified theological synthesis.</p>
+        <p><strong>Using the complete 12-volume bundle:</strong> Download and unzip <code>genesis-complete-commentary.zip</code>, then open <code>index.html</code> in any browser to jump seamlessly across all twelve self-contained Parashah volumes offline (zero JavaScript required).</p>
+      </div>
+      <div>
+        <ol class="toc-list">
+          <li><span>Total Chapters &amp; Parashot</span><span class="toc-ref">50 chs · 12 vols</span></li>
+          <li><span>Masoretic Hebrew &amp; JPS Verses</span><span class="toc-ref">1,533 verses</span></li>
+          <li><span>Hover-Parsed Hebrew Tokens</span><span class="toc-ref">21,978 words</span></li>
+          <li><span>Hebrew Typography</span><span class="toc-ref">Noto Serif Hebrew + Cardo</span></li>
+          <li><span>Interactive Engine</span><span class="toc-ref">100% Static CSS (0 JS)</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="legend-strip">
+      <p class="legend-title">Interlinear Grammar &amp; Textual Clue Key (hover any Hebrew word for instant parsing &amp; syntactical usage)</p>
+      <div class="legend-grid">
+        <div class="legend-item">
+          <span class="legend-swatch c-way">Waw-Consecutive</span><br>
+          <em>Wayyiqtol</em> &amp; <em>weqatal</em> narrative mainline verbs advancing sequential action.
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch c-disj">Disjunctive / Circumstantial</span><br>
+          <em>Waw</em> + subject/<em>qatal</em>, participial, &amp; periphrastic clauses marking background, state, or contrast.
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch c-vol">Volitional &amp; Emphatic</span><br>
+          Imperatives, cohortatives, jussives, &amp; infinitive absolutes carrying commands, vows, or pleas.
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch c-stem">Marked Binyan / Aspect</span><br>
+          Piel factitive/intensive, Niphal reciprocal/passive, Hiphil causative, &amp; Hithpael shifts.
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch c-clue">Textual &amp; Lexical Clues</span><br>
+          <em>Leitwörter</em>, wordplays, <em>hapax legomena</em>, &amp; Masoretic markers (<em>puncta</em>, <code>{פ}</code>).
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="sec">
+    <h2>Primeval History (Genesis 1:1–11:32)</h2>
+    <p class="measure">Creation as cosmic sanctuary, Edenic exile, the Flood palistrophe, seventy nations, and Babel.</p>
+    <div class="horizons">
+        <div class="horizon-item">
+          <h4><a href="01-bereshit.html">01 · Parashat Bereshit</a> <span class="he" style="margin-left:8px;font-weight:400;">בְּרֵאשִׁית</span></h4>
+          <p><strong>Gen 1:1–6:8</strong> (146 verses). Cosmic Sanctuary, Edenic Exile, Fratricide, and the Solitary Remnant.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="02-noach.html">02 · Parashat Noach</a> <span class="he" style="margin-left:8px;font-weight:400;">נֹחַ</span></h4>
+          <p><strong>Gen 6:9–11:32</strong> (153 verses). Uncreation and Recreation, the Rainbow Covenant, the Nations, and Babel.</p>
+        </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Abraham Cycle (Genesis 12:1–25:18)</h2>
+    <p class="measure">Unconditioned call, Melchizedek, unilateral covenant between the pieces, Mamre, Moriah, and Machpelah.</p>
+    <div class="horizons">
+        <div class="horizon-item">
+          <h4><a href="03-lech-lecha.html">03 · Parashat Lech-Lecha</a> <span class="he" style="margin-left:8px;font-weight:400;">לֶךְ־לְךָ</span></h4>
+          <p><strong>Gen 12:1–17:27</strong> (126 verses). The Unconditioned Call, Melchizedek, Covenant Between the Pieces, and Circumcision.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="04-vayera.html">04 · Parashat Vayera</a> <span class="he" style="margin-left:8px;font-weight:400;">וַיֵּרָא</span></h4>
+          <p><strong>Gen 18:1–22:24</strong> (147 verses). Hospitality at Mamre, Sodom&#x27;s Judgment, Isaac&#x27;s Birth, and the Akedah.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="05-chayei-sara.html">05 · Parashat Chayei Sara</a> <span class="he" style="margin-left:8px;font-weight:400;">חַיֵּי שָׂרָה</span></h4>
+          <p><strong>Gen 23:1–25:18</strong> (105 verses). The Cave of Machpelah, Rebekah at the Well, and the Passing of Abraham.</p>
+        </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Jacob Cycle (Genesis 25:19–36:43)</h2>
+    <p class="measure">Prenatal oracle, Bethel stairway, Laban&#x27;s deception, Peniel wrestling, Shechem crisis, and Esau&#x27;s kings.</p>
+    <div class="horizons">
+        <div class="horizon-item">
+          <h4><a href="06-toldot.html">06 · Parashat Toldot</a> <span class="he" style="margin-left:8px;font-weight:400;">תּוֹלְדֹת</span></h4>
+          <p><strong>Gen 25:19–28:9</strong> (106 verses). The Prenatal Oracle, Isaac at Gerar, the Stolen Blessing, and Exile.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="07-vayetzei.html">07 · Parashat Vayetzei</a> <span class="he" style="margin-left:8px;font-weight:400;">וַיֵּצֵא</span></h4>
+          <p><strong>Gen 28:10–32:3</strong> (148 verses). The Bethel Stairway, Laban&#x27;s Deception, Eleven Sons, and Mahanaim.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="08-vayishlach.html">08 · Parashat Vayishlach</a> <span class="he" style="margin-left:8px;font-weight:400;">וַיִּשְׁלַח</span></h4>
+          <p><strong>Gen 32:4–36:43</strong> (153 verses). Peniel Wrestling, Esau&#x27;s Embrace, Shechem Crisis, Bethel Renewal, and Edom&#x27;s Kings.</p>
+        </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Joseph Cycle (Genesis 37:1–50:26)</h2>
+    <p class="measure">Dreams and pit, Judah and Tamar, Egyptian exaltation, substitutionary plea, tribal testament, and a coffin in Egypt.</p>
+    <div class="horizons">
+        <div class="horizon-item">
+          <h4><a href="09-vayeshev.html">09 · Parashat Vayeshev</a> <span class="he" style="margin-left:8px;font-weight:400;">וַיֵּשֶׁב</span></h4>
+          <p><strong>Gen 37:1–40:23</strong> (112 verses). Joseph&#x27;s Dreams, Judah and Tamar, Potiphar&#x27;s House, and the Royal Prison.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="10-miketz.html">10 · Parashat Miketz</a> <span class="he" style="margin-left:8px;font-weight:400;">מִקֵּץ</span></h4>
+          <p><strong>Gen 41:1–44:17</strong> (146 verses). Pharaoh&#x27;s Dreams, Exaltation, Famine Journeys, and the Silver Cup Test.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="11-vayigash.html">11 · Parashat Vayigash</a> <span class="he" style="margin-left:8px;font-weight:400;">וַיִּגַּשׁ</span></h4>
+          <p><strong>Gen 44:18–47:27</strong> (106 verses). Judah&#x27;s Substitutionary Plea, Joseph&#x27;s Disclosure, and the Seventy in Goshen.</p>
+        </div>
+        <div class="horizon-item">
+          <h4><a href="12-vayechi.html">12 · Parashat Vayechi</a> <span class="he" style="margin-left:8px;font-weight:400;">וַיְחִי</span></h4>
+          <p><strong>Gen 47:28–50:26</strong> (85 verses). Crossed Hands, Jacob&#x27;s Tribal Testament, Machpelah Burial, and a Coffin in Egypt.</p>
+        </div>
+    </div>
+  </section>
+
+  <section class="full-band">
+    <div class="grid">
+      <div class="col-9 measure">
+        <h2>From Cosmic Sanctuary to a Coffin in Egypt</h2>
+        <p>Genesis opens with effortless divine creation ("In the beginning God created the heavens and the earth," 1:1) and closes with an unburied wooden box waiting in foreign soil ("placed in a coffin in Egypt," 50:26). Between those two poles, God never abandons his image-bearers: he clothes exiles east of Eden, hangs his warrior's bow in the clouds after the Flood, passes alone between severed treaty halves for Abraham, wounds and renames Jacob at the Jabbok, and weaves fraternal betrayal into life-preserving providence through Joseph. Genesis ends unfinished by design, training every generation to walk in expectant faith until God visits his people and brings them home.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sources" class="sec">
+    <div class="grid">
+      <div class="col-10">
+        <h2>Primary Sources &amp; Grounded Research Library</h2>
+        <ol class="sources-list">
+          <li>Primary Masoretic Hebrew &amp; Revised JPS Text (Genesis 1–50): <a href="https://www.sefaria.org/Genesis.1" target="_blank" rel="noopener noreferrer">Sefaria Book of Genesis</a>.</li>
+          <li>Weekly Torah Reading Schedule: <a href="https://drive.google.com/file/d/1L42w98-KgahyeN3qxYzko0ThwitC0eW4/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">hebcal_2026_2027_usa.csv</a>.</li>
+          <li>NotebookLM Grounding Corpora: <a href="https://gemini.google.com/notebook/46880a65-c885-4c00-b89e-27e67c706903" target="_blank" rel="noopener noreferrer">Genesis</a>, <a href="https://gemini.google.com/notebook/781cdf02-e5b2-40c5-84e1-890f5f87cbd6" target="_blank" rel="noopener noreferrer">Ancient Near Eastern Languages</a>, <a href="https://gemini.google.com/notebook/d5d7e729-1994-4c67-86d8-07f73f68135b" target="_blank" rel="noopener noreferrer">ANE Background</a>, <a href="https://gemini.google.com/notebook/c29befcf-bbce-46a6-ac93-c5153a2de84c" target="_blank" rel="noopener noreferrer">Intertextuality</a>, <a href="https://gemini.google.com/notebook/fc47562a-ffa5-4ad8-8699-3b921425ad0e" target="_blank" rel="noopener noreferrer">Jewish Tradition / JPS</a>, and <a href="https://gemini.google.com/notebook/90a05b0e-2918-4f1f-950f-ff5988ffa2ed" target="_blank" rel="noopener noreferrer">Second Temple Period</a>.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
