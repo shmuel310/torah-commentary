@@ -392,19 +392,354 @@ ol.sources-list li { margin-bottom: 9px; }
   .legend-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .col-10, .col-9 { grid-column: 1 / -1; }
 }
+
+/* === Apple Dock-Style Slide Motion Parashah Rail === */
+.chapter-rail {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(250, 250, 249, 0.90);
+  backdrop-filter: blur(16px) saturate(1.25);
+  -webkit-backdrop-filter: blur(16px) saturate(1.25);
+  border-bottom: 1px solid var(--hair);
+  padding: 0;
+  display: block;
+}
+.rail-top {
+  padding: 8px clamp(16px, 5vw, 72px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  border-bottom: 1px solid rgba(228, 228, 231, 0.65);
+}
+.rail-top-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rail-brand {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.rail-brand:hover { color: var(--accent-text); }
+.book-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(244, 244, 245, 0.9);
+  border: 1px solid var(--hair);
+  border-radius: 999px;
+  padding: 2px;
+}
+.book-pill {
+  font-family: 'Outfit', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--mute);
+  background: transparent;
+  border: none;
+  border-radius: 999px;
+  padding: 3px 9px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.book-pill:hover { color: var(--ink); }
+.book-pill.active {
+  background: var(--paper);
+  color: var(--accent-text);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(24, 24, 27, 0.08);
+}
+.rail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 13px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rail-links a {
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--mute);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1.5px solid transparent;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+.rail-links a:hover, .rail-links a.active {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent);
+}
+
+.dock-shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(8px, 2vw, 24px);
+  background: linear-gradient(180deg, rgba(244, 244, 245, 0.52) 0%, rgba(250, 250, 249, 0.78) 100%);
+}
+.dock-arrow {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid var(--hair);
+  background: rgba(250, 250, 249, 0.94);
+  color: var(--ink2);
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 4;
+  box-shadow: 0 2px 6px rgba(24, 24, 27, 0.06);
+  transition: transform 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.dock-arrow:hover {
+  color: var(--accent-text);
+  border-color: var(--accent);
+  transform: scale(1.08);
+}
+.parashah-dock {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 16px 14px 10px;
+  margin: 0 4px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+  mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+}
+.parashah-dock::-webkit-scrollbar { display: none; }
+
+.dock-divider {
+  flex: 0 0 auto;
+  width: 1px;
+  height: 30px;
+  background: var(--hair);
+  margin: 0 5px 8px;
+  align-self: flex-end;
+}
+.dock-divider.is-hidden { display: none; }
+
+.dock-item {
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 58px;
+  padding: 5px 8px 6px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(228, 228, 231, 0.95);
+  box-shadow: 0 1px 3px rgba(24, 24, 27, 0.05);
+  text-decoration: none;
+  color: var(--ink);
+  transform-origin: center bottom;
+  will-change: transform, margin;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+              margin 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+              background 0.16s ease,
+              border-color 0.16s ease,
+              box-shadow 0.18s ease;
+}
+.dock-item.is-hidden { display: none; }
+.dock-item:hover,
+.dock-item:focus-visible {
+  z-index: 12;
+  background: #FFFFFF;
+  border-color: var(--accent);
+  box-shadow: 0 10px 22px -6px rgba(154, 52, 18, 0.22), 0 2px 6px rgba(24, 24, 27, 0.08);
+  outline: none;
+}
+/* Pure-CSS fallback zoom for keyboard focus or no-JS environments */
+.parashah-dock:not(.js-dock-active) .dock-item:hover,
+.dock-item:focus-visible {
+  transform: scale(1.32) translateY(-5px);
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.dock-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--mute);
+  line-height: 1.1;
+}
+.dock-item[data-book="gen"] .dock-num { color: #52525B; }
+.dock-item[data-book="exod"] .dock-num { color: #92400E; }
+.dock-item[data-book="lev"] .dock-num { color: var(--accent-text); }
+
+.dock-he {
+  font-family: 'Noto Serif Hebrew', 'Cardo', serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+  direction: rtl;
+  white-space: nowrap;
+}
+.dock-en {
+  font-family: 'Outfit', sans-serif;
+  font-size: 9.5px;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--ink2);
+  white-space: nowrap;
+  margin-top: 1px;
+}
+
+.dock-item.is-current {
+  background: #FFF7ED;
+  border-color: var(--accent);
+}
+.dock-item.is-current .dock-en {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+.dock-item.is-current::after {
+  content: "";
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.dock-floating-tip {
+  position: fixed;
+  z-index: 95;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition: opacity 0.12s ease, transform 0.14s ease;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  line-height: 1.35;
+  padding: 6px 11px;
+  border-radius: 7px;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(24, 24, 27, 0.24);
+}
+.dock-floating-tip.visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.dock-floating-tip .tip-he {
+  font-family: 'Noto Serif Hebrew', serif;
+  font-size: 13.5px;
+  margin: 0 6px;
+  color: #FDE68A;
+}
+.dock-floating-tip .tip-ref {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  color: #D4D4D8;
+  margin-left: 6px;
+}
+
+@media (max-width: 720px) {
+  .rail-top { padding: 7px 12px; }
+  .dock-arrow { display: none; }
+  .parashah-dock { padding: 12px 10px 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dock-item { transition: none !important; }
+}
+
 </style>
 </head>
 <body>
-<nav class="chapter-rail" aria-label="Parashah navigation">
-  <a class="rail-brand" href="index.html">Parashat Vayeshev · Genesis 37:1–40:23</a>
-  <ul class="rail-links">
-    <li><a href="#p1">Part 1</a></li>
-    <li><a href="#p2">Part 2</a></li>
-    <li><a href="#p3">Part 3</a></li>
-    <li><a href="#p4">Part 4</a></li>
-    <li><a href="#sources">Bibliography</a></li>
-    <li><a href="index.html">Index</a></li> <li><a href="08-vayishlach.html">Prev: Vayishlach</a></li> <li><a href="10-miketz.html">Next: Miketz</a></li>
-  </ul>
+<nav class="chapter-rail" aria-label="Torah Parashah Dock Navigation">
+  <div class="rail-top">
+    <div class="rail-top-left">
+      <a class="rail-brand" href="index.html">Parashat Vayeshev · Genesis 37:1–40:23</a>
+      <div class="book-pills" role="group" aria-label="Filter Parashah Dock by Book">
+        <button type="button" class="book-pill active" data-filter="all">All 33</button>
+        <button type="button" class="book-pill" data-filter="gen">Genesis</button>
+        <button type="button" class="book-pill" data-filter="exod">Exodus</button>
+        <button type="button" class="book-pill" data-filter="lev">Leviticus</button>
+      </div>
+    </div>
+    <ul class="rail-links">
+      <li><a href="#p1">Part 1</a></li>
+      <li><a href="#p2">Part 2</a></li>
+      <li><a href="#p3">Part 3</a></li>
+      <li><a href="#p4">Part 4</a></li>
+      <li><a href="#sources">Bibliography</a></li>
+      <li><a href="08-vayishlach.html">Prev: Vayishlach</a></li>
+      <li><a href="10-miketz.html">Next: Miketz</a></li>
+    </ul>
+  </div>
+  <div class="dock-shell">
+    <button type="button" id="dock-prev" class="dock-arrow" aria-label="Slide Parashah dock left">&lsaquo;</button>
+    <div id="parashah-dock" class="parashah-dock" role="region" aria-label="All 33 Parashot slide dock">
+      <a class="dock-item" href="index.html" data-book="home" data-num="00" data-title="Torah Commentary Index" data-he="תּוֹרָה" data-ref="33 Parashot"><span class="dock-num">INDEX</span><span class="dock-he">תּוֹרָה</span><span class="dock-en">All 33</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="01-bereshit.html" data-book="gen" data-num="01" data-title="Parashat Bereshit" data-he="בְּרֵאשִׁית" data-ref="Gen 1:1–6:8"><span class="dock-num">01</span><span class="dock-he">בְּרֵאשִׁית</span><span class="dock-en">Bereshit</span></a>
+      <a class="dock-item" href="02-noach.html" data-book="gen" data-num="02" data-title="Parashat Noach" data-he="נֹחַ" data-ref="Gen 6:9–11:32"><span class="dock-num">02</span><span class="dock-he">נֹחַ</span><span class="dock-en">Noach</span></a>
+      <a class="dock-item" href="03-lech-lecha.html" data-book="gen" data-num="03" data-title="Parashat Lech-Lecha" data-he="לֶךְ־לְךָ" data-ref="Gen 12:1–17:27"><span class="dock-num">03</span><span class="dock-he">לֶךְ־לְךָ</span><span class="dock-en">Lech-Lecha</span></a>
+      <a class="dock-item" href="04-vayera.html" data-book="gen" data-num="04" data-title="Parashat Vayera" data-he="וַיֵּרָא" data-ref="Gen 18:1–22:24"><span class="dock-num">04</span><span class="dock-he">וַיֵּרָא</span><span class="dock-en">Vayera</span></a>
+      <a class="dock-item" href="05-chayei-sara.html" data-book="gen" data-num="05" data-title="Parashat Chayei Sara" data-he="חַיֵּי שָׂרָה" data-ref="Gen 23:1–25:18"><span class="dock-num">05</span><span class="dock-he">חַיֵּי שָׂרָה</span><span class="dock-en">Chayei Sara</span></a>
+      <a class="dock-item" href="06-toldot.html" data-book="gen" data-num="06" data-title="Parashat Toldot" data-he="תּוֹלְדֹת" data-ref="Gen 25:19–28:9"><span class="dock-num">06</span><span class="dock-he">תּוֹלְדֹת</span><span class="dock-en">Toldot</span></a>
+      <a class="dock-item" href="07-vayetzei.html" data-book="gen" data-num="07" data-title="Parashat Vayetzei" data-he="וַיֵּצֵא" data-ref="Gen 28:10–32:3"><span class="dock-num">07</span><span class="dock-he">וַיֵּצֵא</span><span class="dock-en">Vayetzei</span></a>
+      <a class="dock-item" href="08-vayishlach.html" data-book="gen" data-num="08" data-title="Parashat Vayishlach" data-he="וַיִּשְׁלַח" data-ref="Gen 32:4–36:43"><span class="dock-num">08</span><span class="dock-he">וַיִּשְׁלַח</span><span class="dock-en">Vayishlach</span></a>
+      <a class="dock-item is-current" href="09-vayeshev.html" data-book="gen" data-num="09" data-title="Parashat Vayeshev" data-he="וַיֵּשֶׁב" data-ref="Gen 37:1–40:23"><span class="dock-num">09</span><span class="dock-he">וַיֵּשֶׁב</span><span class="dock-en">Vayeshev</span></a>
+      <a class="dock-item" href="10-miketz.html" data-book="gen" data-num="10" data-title="Parashat Miketz" data-he="מִקֵּץ" data-ref="Gen 41:1–44:17"><span class="dock-num">10</span><span class="dock-he">מִקֵּץ</span><span class="dock-en">Miketz</span></a>
+      <a class="dock-item" href="11-vayigash.html" data-book="gen" data-num="11" data-title="Parashat Vayigash" data-he="וַיִּגַּשׁ" data-ref="Gen 44:18–47:27"><span class="dock-num">11</span><span class="dock-he">וַיִּגַּשׁ</span><span class="dock-en">Vayigash</span></a>
+      <a class="dock-item" href="12-vayechi.html" data-book="gen" data-num="12" data-title="Parashat Vayechi" data-he="וַיְחִי" data-ref="Gen 47:28–50:26"><span class="dock-num">12</span><span class="dock-he">וַיְחִי</span><span class="dock-en">Vayechi</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="13-shemot.html" data-book="exod" data-num="13" data-title="Parashat Shemot" data-he="שְׁמוֹת" data-ref="Exod 1:1–6:1"><span class="dock-num">13</span><span class="dock-he">שְׁמוֹת</span><span class="dock-en">Shemot</span></a>
+      <a class="dock-item" href="14-vaera.html" data-book="exod" data-num="14" data-title="Parashat Vaera" data-he="וָאֵרָא" data-ref="Exod 6:2–9:35"><span class="dock-num">14</span><span class="dock-he">וָאֵרָא</span><span class="dock-en">Vaera</span></a>
+      <a class="dock-item" href="15-bo.html" data-book="exod" data-num="15" data-title="Parashat Bo" data-he="בֹּא" data-ref="Exod 10:1–13:16"><span class="dock-num">15</span><span class="dock-he">בֹּא</span><span class="dock-en">Bo</span></a>
+      <a class="dock-item" href="16-beshalach.html" data-book="exod" data-num="16" data-title="Parashat Beshalach" data-he="בְּשַׁלַּח" data-ref="Exod 13:17–17:16"><span class="dock-num">16</span><span class="dock-he">בְּשַׁלַּח</span><span class="dock-en">Beshalach</span></a>
+      <a class="dock-item" href="17-yitro.html" data-book="exod" data-num="17" data-title="Parashat Yitro" data-he="יִתְרוֹ" data-ref="Exod 18:1–20:26"><span class="dock-num">17</span><span class="dock-he">יִתְרוֹ</span><span class="dock-en">Yitro</span></a>
+      <a class="dock-item" href="18-mishpatim.html" data-book="exod" data-num="18" data-title="Parashat Mishpatim" data-he="מִשְׁפָּטִים" data-ref="Exod 21:1–24:18"><span class="dock-num">18</span><span class="dock-he">מִשְׁפָּטִים</span><span class="dock-en">Mishpatim</span></a>
+      <a class="dock-item" href="19-terumah.html" data-book="exod" data-num="19" data-title="Parashat Terumah" data-he="תְּרוּמָה" data-ref="Exod 25:1–27:19"><span class="dock-num">19</span><span class="dock-he">תְּרוּמָה</span><span class="dock-en">Terumah</span></a>
+      <a class="dock-item" href="20-tetzaveh.html" data-book="exod" data-num="20" data-title="Parashat Tetzaveh" data-he="תְּצַוֶּה" data-ref="Exod 27:20–30:10"><span class="dock-num">20</span><span class="dock-he">תְּצַוֶּה</span><span class="dock-en">Tetzaveh</span></a>
+      <a class="dock-item" href="21-ki-tisa.html" data-book="exod" data-num="21" data-title="Parashat Ki Tisa" data-he="כִּי תִשָּׂא" data-ref="Exod 30:11–34:35"><span class="dock-num">21</span><span class="dock-he">כִּי תִשָּׂא</span><span class="dock-en">Ki Tisa</span></a>
+      <a class="dock-item" href="22-vayakhel.html" data-book="exod" data-num="22" data-title="Parashat Vayakhel" data-he="וַיַּקְהֵל" data-ref="Exod 35:1–38:20"><span class="dock-num">22</span><span class="dock-he">וַיַּקְהֵל</span><span class="dock-en">Vayakhel</span></a>
+      <a class="dock-item" href="23-pekudei.html" data-book="exod" data-num="23" data-title="Parashat Pekudei" data-he="פְקוּדֵי" data-ref="Exod 38:21–40:38"><span class="dock-num">23</span><span class="dock-he">פְקוּדֵי</span><span class="dock-en">Pekudei</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="24-vayikra.html" data-book="lev" data-num="24" data-title="Parashat Vayikra" data-he="וַיִּקְרָא" data-ref="Lev 1:1–5:26"><span class="dock-num">24</span><span class="dock-he">וַיִּקְרָא</span><span class="dock-en">Vayikra</span></a>
+      <a class="dock-item" href="25-tzav.html" data-book="lev" data-num="25" data-title="Parashat Tzav" data-he="צַו" data-ref="Lev 6:1–8:36"><span class="dock-num">25</span><span class="dock-he">צַו</span><span class="dock-en">Tzav</span></a>
+      <a class="dock-item" href="26-shemini.html" data-book="lev" data-num="26" data-title="Parashat Shemini" data-he="שְּׁמִינִי" data-ref="Lev 9:1–11:47"><span class="dock-num">26</span><span class="dock-he">שְּׁמִינִי</span><span class="dock-en">Shemini</span></a>
+      <a class="dock-item" href="27-tazria.html" data-book="lev" data-num="27" data-title="Parashat Tazria" data-he="תַזְרִיעַ" data-ref="Lev 12:1–13:59"><span class="dock-num">27</span><span class="dock-he">תַזְרִיעַ</span><span class="dock-en">Tazria</span></a>
+      <a class="dock-item" href="28-metzora.html" data-book="lev" data-num="28" data-title="Parashat Metzora" data-he="מְּצֹרָע" data-ref="Lev 14:1–15:33"><span class="dock-num">28</span><span class="dock-he">מְּצֹרָע</span><span class="dock-en">Metzora</span></a>
+      <a class="dock-item" href="29-acharei-mot.html" data-book="lev" data-num="29" data-title="Parashat Acharei Mot" data-he="אַחֲרֵי מוֹת" data-ref="Lev 16:1–18:30"><span class="dock-num">29</span><span class="dock-he">אַחֲרֵי מוֹת</span><span class="dock-en">Acharei Mot</span></a>
+      <a class="dock-item" href="30-kedoshim.html" data-book="lev" data-num="30" data-title="Parashat Kedoshim" data-he="קְדֹשִׁים" data-ref="Lev 19:1–20:27"><span class="dock-num">30</span><span class="dock-he">קְדֹשִׁים</span><span class="dock-en">Kedoshim</span></a>
+      <a class="dock-item" href="31-emor.html" data-book="lev" data-num="31" data-title="Parashat Emor" data-he="אֱמֹר" data-ref="Lev 21:1–24:23"><span class="dock-num">31</span><span class="dock-he">אֱמֹר</span><span class="dock-en">Emor</span></a>
+      <a class="dock-item" href="32-behar.html" data-book="lev" data-num="32" data-title="Parashat Behar" data-he="בְּהַר" data-ref="Lev 25:1–26:2"><span class="dock-num">32</span><span class="dock-he">בְּהַר</span><span class="dock-en">Behar</span></a>
+      <a class="dock-item" href="33-bechukotai.html" data-book="lev" data-num="33" data-title="Parashat Bechukotai" data-he="בְּחֻקֹּתַי" data-ref="Lev 26:3–27:34"><span class="dock-num">33</span><span class="dock-he">בְּחֻקֹּתַי</span><span class="dock-en">Bechukotai</span></a>
+    </div>
+    <button type="button" id="dock-next" class="dock-arrow" aria-label="Slide Parashah dock right">&rsaquo;</button>
+  </div>
+  <div id="dock-floating-tip" class="dock-floating-tip" role="tooltip" aria-hidden="true"></div>
 </nav>
 <div class="page">
 
@@ -3730,5 +4065,161 @@ Syntax: Waw-consecutive (wayyiqtol) advancing foreground narrative mainline">ו�
   </section>
 
 </div>
+<script>
+(function() {
+  var dock = document.getElementById("parashah-dock");
+  if (!dock) return;
+  var items = Array.prototype.slice.call(dock.querySelectorAll(".dock-item"));
+  var dividers = Array.prototype.slice.call(dock.querySelectorAll(".dock-divider"));
+  var tip = document.getElementById("dock-floating-tip");
+  var btnLeft = document.getElementById("dock-prev");
+  var btnRight = document.getElementById("dock-next");
+  var pills = Array.prototype.slice.call(document.querySelectorAll(".book-pill"));
+  var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var rafId = null;
+  var pointerX = null;
+  var activeItem = null;
+
+  dock.classList.add("js-dock-active");
+
+  function centerCurrent(instant) {
+    var cur = dock.querySelector(".dock-item.is-current:not(.is-hidden)");
+    if (!cur) return;
+    var target = cur.offsetLeft - (dock.clientWidth / 2) + (cur.offsetWidth / 2);
+    if (instant) {
+      var prev = dock.style.scrollBehavior;
+      dock.style.scrollBehavior = "auto";
+      dock.scrollLeft = Math.max(0, target);
+      dock.style.scrollBehavior = prev || "";
+    } else {
+      dock.scrollTo({ left: Math.max(0, target), behavior: "smooth" });
+    }
+  }
+  centerCurrent(true);
+
+  function updateMagnification() {
+    rafId = null;
+    if (reducedMotion || pointerX === null) return;
+    var sigma = 82;
+    var maxAdd = 0.38;
+    for (var i = 0; i < items.length; i++) {
+      var el = items[i];
+      if (el.classList.contains("is-hidden")) continue;
+      var rect = el.getBoundingClientRect();
+      var cx = rect.left + rect.width / 2;
+      var d = pointerX - cx;
+      var boost = maxAdd * Math.exp(-(d * d) / (2 * sigma * sigma));
+      if (boost < 0.008) {
+        el.style.transform = "";
+        el.style.marginLeft = "";
+        el.style.marginRight = "";
+      } else {
+        var scale = 1 + boost;
+        var lift = -(boost * 16);
+        var spread = boost * 18;
+        el.style.transform = "translateY(" + lift.toFixed(2) + "px) scale(" + scale.toFixed(3) + ")";
+        el.style.marginLeft = spread.toFixed(1) + "px";
+        el.style.marginRight = spread.toFixed(1) + "px";
+      }
+    }
+    if (activeItem && tip) {
+      var r = activeItem.getBoundingClientRect();
+      var tx = Math.max(120, Math.min(window.innerWidth - 120, r.left + r.width / 2));
+      tip.style.left = tx + "px";
+      tip.style.top = (r.bottom + 10) + "px";
+    }
+  }
+
+  function resetDock() {
+    pointerX = null;
+    activeItem = null;
+    if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+    for (var i = 0; i < items.length; i++) {
+      items[i].style.transform = "";
+      items[i].style.marginLeft = "";
+      items[i].style.marginRight = "";
+    }
+    if (tip) tip.classList.remove("visible");
+  }
+
+  dock.addEventListener("pointermove", function(e) {
+    if (e.pointerType === "touch") return;
+    pointerX = e.clientX;
+    if (!rafId) rafId = requestAnimationFrame(updateMagnification);
+  });
+
+  dock.addEventListener("pointerleave", resetDock);
+
+  for (var j = 0; j < items.length; j++) {
+    (function(el) {
+      el.addEventListener("pointerenter", function(e) {
+        if (e.pointerType === "touch") return;
+        activeItem = el;
+        if (!tip) return;
+        var num = el.getAttribute("data-num") || "";
+        var title = el.getAttribute("data-title") || "";
+        var he = el.getAttribute("data-he") || "";
+        var ref = el.getAttribute("data-ref") || "";
+        tip.innerHTML = (num ? num + " · " : "") + title +
+          (he ? '<span class="tip-he">' + he + '</span>' : "") +
+          (ref ? '<span class="tip-ref">' + ref + '</span>' : "");
+        var r = el.getBoundingClientRect();
+        var tx = Math.max(120, Math.min(window.innerWidth - 120, r.left + r.width / 2));
+        tip.style.left = tx + "px";
+        tip.style.top = (r.bottom + 10) + "px";
+        tip.classList.add("visible");
+      });
+      el.addEventListener("pointerleave", function() {
+        if (activeItem === el) {
+          activeItem = null;
+          if (tip) tip.classList.remove("visible");
+        }
+      });
+    })(items[j]);
+  }
+
+  dock.addEventListener("wheel", function(e) {
+    if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+      e.preventDefault();
+      dock.scrollLeft += e.deltaY * 1.15;
+    }
+  }, { passive: false });
+
+  if (btnLeft) btnLeft.addEventListener("click", function() {
+    dock.scrollBy({ left: -360, behavior: "smooth" });
+  });
+  if (btnRight) btnRight.addEventListener("click", function() {
+    dock.scrollBy({ left: 360, behavior: "smooth" });
+  });
+
+  function applyBookFilter(book) {
+    for (var i = 0; i < pills.length; i++) {
+      pills[i].classList.toggle("active", pills[i].getAttribute("data-filter") === book);
+    }
+    for (var k = 0; k < items.length; k++) {
+      var b = items[k].getAttribute("data-book");
+      var show = (book === "all" || b === "home" || b === book);
+      items[k].classList.toggle("is-hidden", !show);
+    }
+    for (var d = 0; d < dividers.length; d++) {
+      dividers[d].classList.toggle("is-hidden", book !== "all");
+    }
+    resetDock();
+    if (book === "all") {
+      centerCurrent(false);
+    } else {
+      dock.scrollTo({ left: 0, behavior: "smooth" });
+    }
+  }
+
+  for (var p = 0; p < pills.length; p++) {
+    (function(btn) {
+      btn.addEventListener("click", function() {
+        applyBookFilter(btn.getAttribute("data-filter"));
+      });
+    })(pills[p]);
+  }
+})();
+</script>
 </body>
 </html>
