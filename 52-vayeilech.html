@@ -1,0 +1,2264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parashat Vayeilech (Deuteronomy 31:1–31:30) · Book of Deuteronomy Commentary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Noto+Serif+Hebrew:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/*
+ * Design Taste Frontend · Dials: DESIGN_VARIANCE=7, MOTION_INTENSITY=3, VISUAL_DENSITY=4
+ * Design Read: Scholarly biblical monograph and interlinear study edition. Swiss-editorial asymmetric
+ * typography on neutral Zinc-50 paper (#FAFAF9), singular archival terracotta accent (#9A3412 / #7C2D12),
+ * Fraunces + Instrument Serif + Outfit + Noto Serif Hebrew + Cardo + JetBrains Mono, muted archival
+ * ink-wash grammar highlights (zero purple/neon), zero em-dashes, zero 3-card grids, zero external links.
+ */
+
+:root {
+  --paper: #FAFAF9;
+  --surface: #F4F4F5;
+  --band: #F4F4F5;
+  --ink: #18181B;
+  --ink2: #3F3F46;
+  --mute: #52525B;
+  --hair: #E4E4E7;
+  --hair-strong: #27272A;
+  --accent: #9A3412;
+  --accent-text: #7C2D12;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 16px; scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Fraunces', serif;
+  font-optical-sizing: auto;
+  font-size: 17.5px;
+  line-height: 1.76;
+}
+
+.chapter-rail {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 250, 249, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--hair);
+  padding: 11px clamp(20px, 7vw, 96px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+.rail-brand {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.rail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rail-links a {
+  font-family: 'Outfit', sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--mute);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1.5px solid transparent;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.rail-links a:hover, .rail-links a.active {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent);
+}
+
+.page { padding: 58px clamp(24px, 8.5vw, 108px) 104px; }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 28px; }
+.col-12 { grid-column: 1 / -1; }
+.col-10 { grid-column: 1 / span 10; }
+.col-9  { grid-column: 1 / span 9; }
+.measure { max-width: 64ch; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: 32px 44px;
+  align-items: end;
+  padding-bottom: 42px;
+  border-bottom: 1px solid var(--hair-strong);
+}
+
+h1 {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  font-size: clamp(50px, 6vw, 90px);
+  line-height: 1.0;
+  letter-spacing: -0.025em;
+  margin: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.deck {
+  font-family: 'Outfit', sans-serif;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--ink2);
+  margin: 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--accent);
+}
+
+h2 {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  font-size: clamp(34px, 3.6vw, 50px);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  margin: 0 0 12px;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+h3 {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.35;
+  margin: 34px 0 14px;
+  color: var(--ink);
+}
+
+p { margin: 0 0 18px; color: var(--ink2); }
+a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--ink); }
+strong { color: var(--ink); font-weight: 600; }
+
+.he {
+  font-family: 'Noto Serif Hebrew', 'SBL Hebrew', 'Ezra SIL', 'Cardo', serif;
+  font-size: 1.12em;
+  color: var(--ink);
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-feature-settings: "mark" 1, "mkmk" 1, "ccmp" 1;
+}
+
+.vref {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  font-size: 13.5px;
+  color: var(--accent-text);
+  margin-right: 8px;
+}
+
+.part-subtitle {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0 0 26px;
+}
+
+.sec {
+  margin-top: 96px;
+  padding-top: 36px;
+  border-top: 1px solid var(--hair);
+  scroll-margin-top: 72px;
+}
+
+/* Weekly Reading Recommender Strip on Index */
+.weekly-rec {
+  margin: 34px 0 0;
+  padding: 20px 0 20px 24px;
+  border-left: 3px solid var(--accent);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.weekly-rec-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--accent-text);
+  margin: 0 0 4px;
+}
+
+.weekly-rec-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 32px;
+  line-height: 1.1;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.weekly-rec-meta {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14.5px;
+  color: var(--mute);
+  margin: 0;
+}
+
+.weekly-rec-cta {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-text);
+  text-decoration: none;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 3px;
+  white-space: nowrap;
+}
+
+.weekly-rec-cta:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+.intro-split {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 44px;
+  margin-top: 38px;
+  align-items: start;
+}
+
+.toc-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--hair-strong); }
+.toc-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--hair);
+  font-family: 'Outfit', sans-serif;
+  font-size: 14.5px;
+}
+.toc-list a { font-weight: 500; text-decoration: none; color: var(--ink); }
+.toc-list a:hover { color: var(--accent-text); }
+.toc-ref { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--mute); white-space: nowrap; }
+
+/* Grammar Legend */
+.legend-strip { margin: 40px 0 8px; padding: 20px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+.legend-title { font-family: 'Outfit', sans-serif; font-size: 13px; font-weight: 600; color: var(--ink); margin: 0 0 14px; }
+.legend-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px 20px; }
+.legend-item { font-family: 'Outfit', sans-serif; font-size: 12.5px; line-height: 1.48; color: var(--mute); }
+.legend-swatch { display: inline-block; font-weight: 600; padding: 2px 7px; border-radius: 3px; margin-bottom: 5px; }
+
+.hl { padding: 1px 3px; border-radius: 3px; border-bottom: 2px solid transparent; }
+.c-way  { background: #EEF3F7; color: #1E3A5F; border-bottom-color: #3B628C; }
+.c-disj { background: #EDF5F0; color: #14532D; border-bottom-color: #2E7D52; }
+.c-vol  { background: #FBF4E8; color: #78350F; border-bottom-color: #B4691E; }
+.c-stem { background: #F5EFEA; color: #4A2C2A; border-bottom-color: #8B5E52; }
+.c-clue { background: #FBF0EC; color: #7C2D12; border-bottom-color: #B84A24; }
+
+.hebrew-block { margin: 24px 0 40px; padding: 20px 0 12px; border-top: 2px solid var(--hair-strong); border-bottom: 1px solid var(--hair); }
+.hebrew-meta { font-family: 'Outfit', sans-serif; font-size: 13px; color: var(--mute); margin: 0 0 16px; }
+.interlinear-list { margin-top: 8px; }
+
+.il-row {
+  padding: 14px 12px;
+  margin: 0 -12px;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+}
+.il-row:hover { background-color: rgba(244, 244, 245, 0.72); }
+.il-row:last-child { border-bottom: none; }
+
+.il-he {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Noto Serif Hebrew', 'SBL Hebrew', 'Ezra SIL', 'Cardo', serif;
+  font-size: 22px;
+  line-height: 2.3;
+  font-feature-settings: "mark" 1, "mkmk" 1, "ccmp" 1;
+  text-rendering: optimizeLegibility;
+  color: var(--ink);
+  margin: 0 0 6px;
+  overflow: visible;
+}
+
+.il-en { font-family: 'Fraunces', serif; font-size: 15.5px; line-height: 1.58; color: var(--ink2); margin: 0; }
+.vnum { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: var(--accent-text); margin-left: 8px; }
+.il-vnum { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: var(--accent-text); margin-right: 10px; }
+.il-note { font-family: 'Outfit', sans-serif; font-size: 12.5px; line-height: 1.52; color: var(--mute); margin: 7px 0 0; padding-left: 12px; border-left: 2px solid var(--accent); }
+
+/* Instant Pure-CSS Word Parsing Popover */
+.hw { position: relative; display: inline-block; cursor: help; border-radius: 3px; transition: background-color 0.14s ease; }
+.hw:hover { background-color: rgba(154, 52, 18, 0.10); }
+.hw[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  opacity: 0;
+  visibility: hidden;
+  direction: ltr;
+  text-align: left;
+  white-space: pre-line;
+  width: max-content;
+  max-width: 295px;
+  padding: 10px 13px;
+  background: #18181B;
+  color: #FAFAF9;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.5;
+  border: 1px solid #3F3F46;
+  border-radius: 6px;
+  box-shadow: 0 12px 28px rgba(24, 24, 27, 0.24);
+  z-index: 100;
+  pointer-events: none;
+  transition: opacity 0.14s ease, transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.14s ease;
+}
+.hw[data-tip]::before {
+  content: "";
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  opacity: 0;
+  visibility: hidden;
+  border: 6px solid transparent;
+  border-top-color: #18181B;
+  z-index: 101;
+  pointer-events: none;
+  transition: opacity 0.14s ease, transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.14s ease;
+}
+.hw[data-tip]:hover::after, .hw[data-tip]:hover::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.commentary-split { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 48px; align-items: start; margin-top: 32px; }
+.marginalia { border-top: 2px solid var(--hair-strong); padding-top: 18px; font-family: 'Outfit', sans-serif; font-size: 14px; line-height: 1.65; color: var(--mute); }
+.marginalia h4 { font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 600; color: var(--ink); margin: 0 0 8px; }
+.marginalia p { font-family: 'Outfit', sans-serif; font-size: 14px; line-height: 1.62; color: var(--mute); margin: 0 0 16px; }
+.marginalia-block { padding-bottom: 18px; margin-bottom: 20px; border-bottom: 1px solid var(--hair); }
+.marginalia-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+blockquote.theology {
+  margin: 38px 0 24px;
+  padding: 6px 0 6px 26px;
+  border-left: 3px solid var(--accent);
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: clamp(20px, 2vw, 25px);
+  line-height: 1.46;
+  color: var(--ink);
+  max-width: 58ch;
+}
+
+.horizons { margin: 28px 0 8px; border-top: 1px solid var(--hair); }
+.horizon-item { display: grid; grid-template-columns: minmax(0, 3.5fr) minmax(0, 8.5fr); gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--hair); align-items: baseline; }
+.horizon-item h4 { font-family: 'Outfit', sans-serif; font-size: 14.5px; font-weight: 600; color: var(--accent-text); margin: 0; }
+.horizon-item h4 a { text-decoration: none; }
+.horizon-item h4 a:hover { text-decoration: underline; }
+.horizon-item p { font-family: 'Outfit', sans-serif; font-size: 14.5px; line-height: 1.62; color: var(--ink2); margin: 0; }
+
+.full-band {
+  margin: 92px calc(-1 * clamp(24px, 8.5vw, 108px)) 0;
+  padding: 64px clamp(24px, 8.5vw, 108px);
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+ol.sources-list { font-family: 'Outfit', sans-serif; padding-left: 22px; margin: 18px 0 0; font-size: 14px; line-height: 1.68; color: var(--ink2); }
+ol.sources-list li { margin-bottom: 9px; }
+
+@media (max-width: 960px) {
+  .hero-grid, .intro-split, .commentary-split, .horizon-item { grid-template-columns: 1fr; }
+  .legend-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .col-10, .col-9 { grid-column: 1 / -1; }
+}
+
+/* === Apple Dock-Style Slide Motion Parashah Rail === */
+.chapter-rail {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(250, 250, 249, 0.90);
+  backdrop-filter: blur(16px) saturate(1.25);
+  -webkit-backdrop-filter: blur(16px) saturate(1.25);
+  border-bottom: 1px solid var(--hair);
+  padding: 0;
+  display: block;
+}
+.rail-top {
+  padding: 8px clamp(16px, 5vw, 72px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  border-bottom: 1px solid rgba(228, 228, 231, 0.65);
+}
+.rail-top-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rail-brand {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.rail-brand:hover { color: var(--accent-text); }
+.book-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(244, 244, 245, 0.9);
+  border: 1px solid var(--hair);
+  border-radius: 999px;
+  padding: 2px;
+}
+.book-pill {
+  font-family: 'Outfit', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--mute);
+  background: transparent;
+  border: none;
+  border-radius: 999px;
+  padding: 3px 9px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.book-pill:hover { color: var(--ink); }
+.book-pill.active {
+  background: var(--paper);
+  color: var(--accent-text);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(24, 24, 27, 0.08);
+}
+.rail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 13px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rail-links a {
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--mute);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1.5px solid transparent;
+  transition: color 0.16s ease, border-color 0.16s ease;
+}
+.rail-links a:hover, .rail-links a.active {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent);
+}
+
+.dock-shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(8px, 2vw, 24px);
+  background: linear-gradient(180deg, rgba(244, 244, 245, 0.52) 0%, rgba(250, 250, 249, 0.78) 100%);
+}
+.dock-arrow {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid var(--hair);
+  background: rgba(250, 250, 249, 0.94);
+  color: var(--ink2);
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 4;
+  box-shadow: 0 2px 6px rgba(24, 24, 27, 0.06);
+  transition: transform 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.dock-arrow:hover {
+  color: var(--accent-text);
+  border-color: var(--accent);
+  transform: scale(1.08);
+}
+.parashah-dock {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 16px 14px 10px;
+  margin: 0 4px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+  mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+}
+.parashah-dock::-webkit-scrollbar { display: none; }
+
+.dock-divider {
+  flex: 0 0 auto;
+  width: 1px;
+  height: 30px;
+  background: var(--hair);
+  margin: 0 5px 8px;
+  align-self: flex-end;
+}
+.dock-divider.is-hidden { display: none; }
+
+.dock-item {
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 58px;
+  padding: 5px 8px 6px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(228, 228, 231, 0.95);
+  box-shadow: 0 1px 3px rgba(24, 24, 27, 0.05);
+  text-decoration: none;
+  color: var(--ink);
+  transform-origin: center bottom;
+  will-change: transform, margin;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+              margin 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+              background 0.16s ease,
+              border-color 0.16s ease,
+              box-shadow 0.18s ease;
+}
+.dock-item.is-hidden { display: none; }
+.dock-item:hover,
+.dock-item:focus-visible {
+  z-index: 12;
+  background: #FFFFFF;
+  border-color: var(--accent);
+  box-shadow: 0 10px 22px -6px rgba(154, 52, 18, 0.22), 0 2px 6px rgba(24, 24, 27, 0.08);
+  outline: none;
+}
+/* Pure-CSS fallback zoom for keyboard focus or no-JS environments */
+.parashah-dock:not(.js-dock-active) .dock-item:hover,
+.dock-item:focus-visible {
+  transform: scale(1.32) translateY(-5px);
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.dock-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--mute);
+  line-height: 1.1;
+}
+.dock-item[data-book="gen"] .dock-num { color: #52525B; }
+.dock-item[data-book="exod"] .dock-num { color: #92400E; }
+.dock-item[data-book="lev"] .dock-num { color: var(--accent-text); }
+
+.dock-he {
+  font-family: 'Noto Serif Hebrew', 'Cardo', serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+  direction: rtl;
+  white-space: nowrap;
+}
+.dock-en {
+  font-family: 'Outfit', sans-serif;
+  font-size: 9.5px;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--ink2);
+  white-space: nowrap;
+  margin-top: 1px;
+}
+
+.dock-item.is-current {
+  background: #FFF7ED;
+  border-color: var(--accent);
+}
+.dock-item.is-current .dock-en {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+.dock-item.is-current::after {
+  content: "";
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.dock-floating-tip {
+  position: fixed;
+  z-index: 95;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition: opacity 0.12s ease, transform 0.14s ease;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  line-height: 1.35;
+  padding: 6px 11px;
+  border-radius: 7px;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(24, 24, 27, 0.24);
+}
+.dock-floating-tip.visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.dock-floating-tip .tip-he {
+  font-family: 'Noto Serif Hebrew', serif;
+  font-size: 13.5px;
+  margin: 0 6px;
+  color: #FDE68A;
+}
+.dock-floating-tip .tip-ref {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  color: #D4D4D8;
+  margin-left: 6px;
+}
+
+@media (max-width: 720px) {
+  .rail-top { padding: 7px 12px; }
+  .dock-arrow { display: none; }
+  .parashah-dock { padding: 12px 10px 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dock-item { transition: none !important; }
+}
+
+</style>
+</head>
+<body>
+<nav class="chapter-rail" aria-label="Torah Parashah Dock Navigation">
+  <div class="rail-top">
+    <div class="rail-top-left">
+      <a class="rail-brand" href="index.html">Parashat Vayeilech · Deuteronomy 31:1–31:30</a>
+      <div class="book-pills" role="group" aria-label="Filter Parashah Dock by Book">
+        <button type="button" class="book-pill active" data-filter="all">All 54</button>
+        <button type="button" class="book-pill" data-filter="gen">Genesis</button>
+        <button type="button" class="book-pill" data-filter="exod">Exodus</button>
+        <button type="button" class="book-pill" data-filter="lev">Leviticus</button>
+        <button type="button" class="book-pill" data-filter="num">Numbers</button>
+        <button type="button" class="book-pill" data-filter="deut">Deuteronomy</button>
+      </div>
+    </div>
+    <ul class="rail-links">
+      <li><a href="#p1">Part 1</a></li>
+      <li><a href="#p2">Part 2</a></li>
+      <li><a href="#sources">Bibliography</a></li>
+      <li><a href="51-nitzavim.html">Prev: Nitzavim</a></li>
+      <li><a href="53-haazinu.html">Next: Ha&#x27;azinu</a></li>
+    </ul>
+  </div>
+  <div class="dock-shell">
+    <button type="button" id="dock-prev" class="dock-arrow" aria-label="Slide Parashah dock left">&lsaquo;</button>
+    <div id="parashah-dock" class="parashah-dock" role="region" aria-label="All 54 Parashot slide dock">
+      <a class="dock-item" href="index.html" data-book="home" data-num="00" data-title="Torah Commentary Index" data-he="תּוֹרָה" data-ref="54 Parashot"><span class="dock-num">INDEX</span><span class="dock-he">תּוֹרָה</span><span class="dock-en">All 54</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="01-bereshit.html" data-book="gen" data-num="01" data-title="Parashat Bereshit" data-he="בְּרֵאשִׁית" data-ref="Gen 1:1–6:8"><span class="dock-num">01</span><span class="dock-he">בְּרֵאשִׁית</span><span class="dock-en">Bereshit</span></a>
+      <a class="dock-item" href="02-noach.html" data-book="gen" data-num="02" data-title="Parashat Noach" data-he="נֹחַ" data-ref="Gen 6:9–11:32"><span class="dock-num">02</span><span class="dock-he">נֹחַ</span><span class="dock-en">Noach</span></a>
+      <a class="dock-item" href="03-lech-lecha.html" data-book="gen" data-num="03" data-title="Parashat Lech-Lecha" data-he="לֶךְ־לְךָ" data-ref="Gen 12:1–17:27"><span class="dock-num">03</span><span class="dock-he">לֶךְ־לְךָ</span><span class="dock-en">Lech-Lecha</span></a>
+      <a class="dock-item" href="04-vayera.html" data-book="gen" data-num="04" data-title="Parashat Vayera" data-he="וַיֵּרָא" data-ref="Gen 18:1–22:24"><span class="dock-num">04</span><span class="dock-he">וַיֵּרָא</span><span class="dock-en">Vayera</span></a>
+      <a class="dock-item" href="05-chayei-sara.html" data-book="gen" data-num="05" data-title="Parashat Chayei Sara" data-he="חַיֵּי שָׂרָה" data-ref="Gen 23:1–25:18"><span class="dock-num">05</span><span class="dock-he">חַיֵּי שָׂרָה</span><span class="dock-en">Chayei Sara</span></a>
+      <a class="dock-item" href="06-toldot.html" data-book="gen" data-num="06" data-title="Parashat Toldot" data-he="תּוֹלְדֹת" data-ref="Gen 25:19–28:9"><span class="dock-num">06</span><span class="dock-he">תּוֹלְדֹת</span><span class="dock-en">Toldot</span></a>
+      <a class="dock-item" href="07-vayetzei.html" data-book="gen" data-num="07" data-title="Parashat Vayetzei" data-he="וַיֵּצֵא" data-ref="Gen 28:10–32:3"><span class="dock-num">07</span><span class="dock-he">וַיֵּצֵא</span><span class="dock-en">Vayetzei</span></a>
+      <a class="dock-item" href="08-vayishlach.html" data-book="gen" data-num="08" data-title="Parashat Vayishlach" data-he="וַיִּשְׁלַח" data-ref="Gen 32:4–36:43"><span class="dock-num">08</span><span class="dock-he">וַיִּשְׁלַח</span><span class="dock-en">Vayishlach</span></a>
+      <a class="dock-item" href="09-vayeshev.html" data-book="gen" data-num="09" data-title="Parashat Vayeshev" data-he="וַיֵּשֶׁב" data-ref="Gen 37:1–40:23"><span class="dock-num">09</span><span class="dock-he">וַיֵּשֶׁב</span><span class="dock-en">Vayeshev</span></a>
+      <a class="dock-item" href="10-miketz.html" data-book="gen" data-num="10" data-title="Parashat Miketz" data-he="מִקֵּץ" data-ref="Gen 41:1–44:17"><span class="dock-num">10</span><span class="dock-he">מִקֵּץ</span><span class="dock-en">Miketz</span></a>
+      <a class="dock-item" href="11-vayigash.html" data-book="gen" data-num="11" data-title="Parashat Vayigash" data-he="וַיִּגַּשׁ" data-ref="Gen 44:18–47:27"><span class="dock-num">11</span><span class="dock-he">וַיִּגַּשׁ</span><span class="dock-en">Vayigash</span></a>
+      <a class="dock-item" href="12-vayechi.html" data-book="gen" data-num="12" data-title="Parashat Vayechi" data-he="וַיְחִי" data-ref="Gen 47:28–50:26"><span class="dock-num">12</span><span class="dock-he">וַיְחִי</span><span class="dock-en">Vayechi</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="13-shemot.html" data-book="exod" data-num="13" data-title="Parashat Shemot" data-he="שְׁמוֹת" data-ref="Exod 1:1–6:1"><span class="dock-num">13</span><span class="dock-he">שְׁמוֹת</span><span class="dock-en">Shemot</span></a>
+      <a class="dock-item" href="14-vaera.html" data-book="exod" data-num="14" data-title="Parashat Vaera" data-he="וָאֵרָא" data-ref="Exod 6:2–9:35"><span class="dock-num">14</span><span class="dock-he">וָאֵרָא</span><span class="dock-en">Vaera</span></a>
+      <a class="dock-item" href="15-bo.html" data-book="exod" data-num="15" data-title="Parashat Bo" data-he="בֹּא" data-ref="Exod 10:1–13:16"><span class="dock-num">15</span><span class="dock-he">בֹּא</span><span class="dock-en">Bo</span></a>
+      <a class="dock-item" href="16-beshalach.html" data-book="exod" data-num="16" data-title="Parashat Beshalach" data-he="בְּשַׁלַּח" data-ref="Exod 13:17–17:16"><span class="dock-num">16</span><span class="dock-he">בְּשַׁלַּח</span><span class="dock-en">Beshalach</span></a>
+      <a class="dock-item" href="17-yitro.html" data-book="exod" data-num="17" data-title="Parashat Yitro" data-he="יִתְרוֹ" data-ref="Exod 18:1–20:26"><span class="dock-num">17</span><span class="dock-he">יִתְרוֹ</span><span class="dock-en">Yitro</span></a>
+      <a class="dock-item" href="18-mishpatim.html" data-book="exod" data-num="18" data-title="Parashat Mishpatim" data-he="מִשְׁפָּטִים" data-ref="Exod 21:1–24:18"><span class="dock-num">18</span><span class="dock-he">מִשְׁפָּטִים</span><span class="dock-en">Mishpatim</span></a>
+      <a class="dock-item" href="19-terumah.html" data-book="exod" data-num="19" data-title="Parashat Terumah" data-he="תְּרוּמָה" data-ref="Exod 25:1–27:19"><span class="dock-num">19</span><span class="dock-he">תְּרוּמָה</span><span class="dock-en">Terumah</span></a>
+      <a class="dock-item" href="20-tetzaveh.html" data-book="exod" data-num="20" data-title="Parashat Tetzaveh" data-he="תְּצַוֶּה" data-ref="Exod 27:20–30:10"><span class="dock-num">20</span><span class="dock-he">תְּצַוֶּה</span><span class="dock-en">Tetzaveh</span></a>
+      <a class="dock-item" href="21-ki-tisa.html" data-book="exod" data-num="21" data-title="Parashat Ki Tisa" data-he="כִּי תִשָּׂא" data-ref="Exod 30:11–34:35"><span class="dock-num">21</span><span class="dock-he">כִּי תִשָּׂא</span><span class="dock-en">Ki Tisa</span></a>
+      <a class="dock-item" href="22-vayakhel.html" data-book="exod" data-num="22" data-title="Parashat Vayakhel" data-he="וַיַּקְהֵל" data-ref="Exod 35:1–38:20"><span class="dock-num">22</span><span class="dock-he">וַיַּקְהֵל</span><span class="dock-en">Vayakhel</span></a>
+      <a class="dock-item" href="23-pekudei.html" data-book="exod" data-num="23" data-title="Parashat Pekudei" data-he="פְקוּדֵי" data-ref="Exod 38:21–40:38"><span class="dock-num">23</span><span class="dock-he">פְקוּדֵי</span><span class="dock-en">Pekudei</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="24-vayikra.html" data-book="lev" data-num="24" data-title="Parashat Vayikra" data-he="וַיִּקְרָא" data-ref="Lev 1:1–5:26"><span class="dock-num">24</span><span class="dock-he">וַיִּקְרָא</span><span class="dock-en">Vayikra</span></a>
+      <a class="dock-item" href="25-tzav.html" data-book="lev" data-num="25" data-title="Parashat Tzav" data-he="צַו" data-ref="Lev 6:1–8:36"><span class="dock-num">25</span><span class="dock-he">צַו</span><span class="dock-en">Tzav</span></a>
+      <a class="dock-item" href="26-shemini.html" data-book="lev" data-num="26" data-title="Parashat Shemini" data-he="שְּׁמִינִי" data-ref="Lev 9:1–11:47"><span class="dock-num">26</span><span class="dock-he">שְּׁמִינִי</span><span class="dock-en">Shemini</span></a>
+      <a class="dock-item" href="27-tazria.html" data-book="lev" data-num="27" data-title="Parashat Tazria" data-he="תַזְרִיעַ" data-ref="Lev 12:1–13:59"><span class="dock-num">27</span><span class="dock-he">תַזְרִיעַ</span><span class="dock-en">Tazria</span></a>
+      <a class="dock-item" href="28-metzora.html" data-book="lev" data-num="28" data-title="Parashat Metzora" data-he="מְּצֹרָע" data-ref="Lev 14:1–15:33"><span class="dock-num">28</span><span class="dock-he">מְּצֹרָע</span><span class="dock-en">Metzora</span></a>
+      <a class="dock-item" href="29-acharei-mot.html" data-book="lev" data-num="29" data-title="Parashat Acharei Mot" data-he="אַחֲרֵי מוֹת" data-ref="Lev 16:1–18:30"><span class="dock-num">29</span><span class="dock-he">אַחֲרֵי מוֹת</span><span class="dock-en">Acharei Mot</span></a>
+      <a class="dock-item" href="30-kedoshim.html" data-book="lev" data-num="30" data-title="Parashat Kedoshim" data-he="קְדֹשִׁים" data-ref="Lev 19:1–20:27"><span class="dock-num">30</span><span class="dock-he">קְדֹשִׁים</span><span class="dock-en">Kedoshim</span></a>
+      <a class="dock-item" href="31-emor.html" data-book="lev" data-num="31" data-title="Parashat Emor" data-he="אֱמֹר" data-ref="Lev 21:1–24:23"><span class="dock-num">31</span><span class="dock-he">אֱמֹר</span><span class="dock-en">Emor</span></a>
+      <a class="dock-item" href="32-behar.html" data-book="lev" data-num="32" data-title="Parashat Behar" data-he="בְּהַר" data-ref="Lev 25:1–26:2"><span class="dock-num">32</span><span class="dock-he">בְּהַר</span><span class="dock-en">Behar</span></a>
+      <a class="dock-item" href="33-bechukotai.html" data-book="lev" data-num="33" data-title="Parashat Bechukotai" data-he="בְּחֻקֹּתַי" data-ref="Lev 26:3–27:34"><span class="dock-num">33</span><span class="dock-he">בְּחֻקֹּתַי</span><span class="dock-en">Bechukotai</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="34-bamidbar.html" data-book="num" data-num="34" data-title="Parashat Bamidbar" data-he="בְּמִדְבַּר" data-ref="Num 1:1–4:20"><span class="dock-num">34</span><span class="dock-he">בְּמִדְבַּר</span><span class="dock-en">Bamidbar</span></a>
+      <a class="dock-item" href="35-naso.html" data-book="num" data-num="35" data-title="Parashat Naso" data-he="נָשֹׂא" data-ref="Num 4:21–7:89"><span class="dock-num">35</span><span class="dock-he">נָשֹׂא</span><span class="dock-en">Naso</span></a>
+      <a class="dock-item" href="36-behaalotcha.html" data-book="num" data-num="36" data-title="Parashat Beha&#x27;alotcha" data-he="בְּהַעֲלֹתְךָ" data-ref="Num 8:1–12:16"><span class="dock-num">36</span><span class="dock-he">בְּהַעֲלֹתְךָ</span><span class="dock-en">Beha&#x27;alotcha</span></a>
+      <a class="dock-item" href="37-shlach.html" data-book="num" data-num="37" data-title="Parashat Sh&#x27;lach" data-he="שְׁלַח־לְךָ" data-ref="Num 13:1–15:41"><span class="dock-num">37</span><span class="dock-he">שְׁלַח־לְךָ</span><span class="dock-en">Sh&#x27;lach</span></a>
+      <a class="dock-item" href="38-korach.html" data-book="num" data-num="38" data-title="Parashat Korach" data-he="קֹרַח" data-ref="Num 16:1–18:32"><span class="dock-num">38</span><span class="dock-he">קֹרַח</span><span class="dock-en">Korach</span></a>
+      <a class="dock-item" href="39-chukat.html" data-book="num" data-num="39" data-title="Parashat Chukat" data-he="חֻקַּת" data-ref="Num 19:1–22:1"><span class="dock-num">39</span><span class="dock-he">חֻקַּת</span><span class="dock-en">Chukat</span></a>
+      <a class="dock-item" href="40-balak.html" data-book="num" data-num="40" data-title="Parashat Balak" data-he="בָּלָק" data-ref="Num 22:2–25:9"><span class="dock-num">40</span><span class="dock-he">בָּלָק</span><span class="dock-en">Balak</span></a>
+      <a class="dock-item" href="41-pinchas.html" data-book="num" data-num="41" data-title="Parashat Pinchas" data-he="פִּינְחָס" data-ref="Num 25:10–30:1"><span class="dock-num">41</span><span class="dock-he">פִּינְחָס</span><span class="dock-en">Pinchas</span></a>
+      <a class="dock-item" href="42-matot.html" data-book="num" data-num="42" data-title="Parashat Matot" data-he="מַטּוֹת" data-ref="Num 30:2–32:42"><span class="dock-num">42</span><span class="dock-he">מַטּוֹת</span><span class="dock-en">Matot</span></a>
+      <a class="dock-item" href="43-masei.html" data-book="num" data-num="43" data-title="Parashat Masei" data-he="מַסְעֵי" data-ref="Num 33:1–36:13"><span class="dock-num">43</span><span class="dock-he">מַסְעֵי</span><span class="dock-en">Masei</span></a>
+      <span class="dock-divider" aria-hidden="true"></span>
+      <a class="dock-item" href="44-devarim.html" data-book="deut" data-num="44" data-title="Parashat Devarim" data-he="דְּבָרִים" data-ref="Deut 1:1–3:22"><span class="dock-num">44</span><span class="dock-he">דְּבָרִים</span><span class="dock-en">Devarim</span></a>
+      <a class="dock-item" href="45-vaetchanan.html" data-book="deut" data-num="45" data-title="Parashat Vaetchanan" data-he="וָאֶתְחַנַּן" data-ref="Deut 3:23–7:11"><span class="dock-num">45</span><span class="dock-he">וָאֶתְחַנַּן</span><span class="dock-en">Vaetchanan</span></a>
+      <a class="dock-item" href="46-eikev.html" data-book="deut" data-num="46" data-title="Parashat Eikev" data-he="עֵקֶב" data-ref="Deut 7:12–11:25"><span class="dock-num">46</span><span class="dock-he">עֵקֶב</span><span class="dock-en">Eikev</span></a>
+      <a class="dock-item" href="47-reeh.html" data-book="deut" data-num="47" data-title="Parashat Re&#x27;eh" data-he="רְאֵה" data-ref="Deut 11:26–16:17"><span class="dock-num">47</span><span class="dock-he">רְאֵה</span><span class="dock-en">Re&#x27;eh</span></a>
+      <a class="dock-item" href="48-shoftim.html" data-book="deut" data-num="48" data-title="Parashat Shoftim" data-he="שׁוֹפְטִים" data-ref="Deut 16:18–21:9"><span class="dock-num">48</span><span class="dock-he">שׁוֹפְטִים</span><span class="dock-en">Shoftim</span></a>
+      <a class="dock-item" href="49-ki-teitzei.html" data-book="deut" data-num="49" data-title="Parashat Ki Teitzei" data-he="כִּי־תֵצֵא" data-ref="Deut 21:10–25:19"><span class="dock-num">49</span><span class="dock-he">כִּי־תֵצֵא</span><span class="dock-en">Ki Teitzei</span></a>
+      <a class="dock-item" href="50-ki-tavo.html" data-book="deut" data-num="50" data-title="Parashat Ki Tavo" data-he="כִּי־תָבוֹא" data-ref="Deut 26:1–29:8"><span class="dock-num">50</span><span class="dock-he">כִּי־תָבוֹא</span><span class="dock-en">Ki Tavo</span></a>
+      <a class="dock-item" href="51-nitzavim.html" data-book="deut" data-num="51" data-title="Parashat Nitzavim" data-he="נִצָּבִים" data-ref="Deut 29:9–30:20"><span class="dock-num">51</span><span class="dock-he">נִצָּבִים</span><span class="dock-en">Nitzavim</span></a>
+      <a class="dock-item is-current" aria-current="page" href="52-vayeilech.html" data-book="deut" data-num="52" data-title="Parashat Vayeilech" data-he="וַיֵּלֶךְ" data-ref="Deut 31:1–31:30"><span class="dock-num">52</span><span class="dock-he">וַיֵּלֶךְ</span><span class="dock-en">Vayeilech</span></a>
+      <a class="dock-item" href="53-haazinu.html" data-book="deut" data-num="53" data-title="Parashat Ha&#x27;azinu" data-he="הַאֲזִינוּ" data-ref="Deut 32:1–32:52"><span class="dock-num">53</span><span class="dock-he">הַאֲזִינוּ</span><span class="dock-en">Ha&#x27;azinu</span></a>
+      <a class="dock-item" href="54-vezot-haberakhah.html" data-book="deut" data-num="54" data-title="Parashat VeZot HaBerakhah" data-he="וְזֹאת הַבְּרָכָה" data-ref="Deut 33:1–34:12"><span class="dock-num">54</span><span class="dock-he">וְזֹאת הַבְּרָכָה</span><span class="dock-en">VeZot HaBerakhah</span></a>
+    </div>
+    <button type="button" id="dock-next" class="dock-arrow" aria-label="Slide Parashah dock right">&rsaquo;</button>
+  </div>
+  <div id="dock-floating-tip" class="dock-floating-tip" role="tooltip" aria-hidden="true"></div>
+</nav>
+<div class="page">
+  <header class="hero-grid">
+    <div>
+      <h1>Parashat Vayeilech: Joshua&#x27;s Succession, Written Torah, and the Witness Song</h1>
+    </div>
+    <div>
+      <p class="deck">Deuteronomy 31:1–31:30 (30 verses, <span class="he">וַיֵּלֶךְ</span>). The shortest weekly reading in the Pentateuch marks the decisive institutional transition from Moses&#x27; living voice to Joshua&#x27;s leadership, the archived Torah scroll, and the unforgettable witness song.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="intro-split">
+      <div class="measure">
+        <p>Parashat Vayeilech (Deuteronomy 31:1–30), the shortest weekly reading in the Pentateuch, marks the decisive institutional transition from Moses&#x27; living voice to the enduring authority of written Torah (Tigay, Nelson, Lundbom). Having concluded the covenantal stipulations and blessings and curses on the plains of Moab, Moses confronts his own mortality at one hundred and twenty years of age and prepares Israel for entry into Canaan without him. The pericope weaves together three interlocking mechanisms of covenant continuity: the public and theophanic commissioning of Joshua as military and communal successor, the inscription and deposition of the Torah scroll alongside the ark for septennial public recitation during the Hakhel assembly, and the composition of a poetic witness song designed to outlive future apostasy (Craigie, Block, McConville). Reflecting ancient Near Eastern vassal-treaty protocols for archival deposit and periodic reading (Weinfeld), Deuteronomy 31 shifts the locus of covenant mediation from a singular prophetic mediator to an accessible, reproducible text guarded by priests and memorized by the entire community (Rashi, Ramban, b. Bava Batra 14b).</p>
+      </div>
+      <div>
+        <ol class="toc-list">
+        <li><a href="#p1">Part 1 · Succession to Joshua, Writing of the Torah, and the Septennial Hakhel Assembly</a><span class="toc-ref">Deut 31:1–13</span></li>
+        <li><a href="#p2">Part 2 · Tent of Meeting Theophany, Foretold Apostasy, Witness Song, and Depositing the Scroll Beside the Ark</a><span class="toc-ref">Deut 31:14–30</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="legend-strip">
+      <p class="legend-title">Interlinear Grammar &amp; Textual Clue Key (hover any Hebrew word for instant OSHB parsing &amp; syntactical usage)</p>
+      <div class="legend-grid">
+        <div class="legend-item"><span class="legend-swatch c-way">Waw-Consecutive</span><br><em>Wayyiqtol</em> &amp; <em>weqatal</em> narrative and prescriptive legal mainline verbs.</div>
+        <div class="legend-item"><span class="legend-swatch c-disj">Disjunctive / Casuistic</span><br><em>Waw</em> + non-verb, <em>ki/im</em> legal triggers, &amp; participial clauses marking state or subcases.</div>
+        <div class="legend-item"><span class="legend-swatch c-vol">Volitional &amp; Emphatic</span><br>Imperatives, cohortatives, jussives, &amp; infinitive absolutes carrying commands or decrees.</div>
+        <div class="legend-item"><span class="legend-swatch c-stem">Marked Binyan / Aspect</span><br>Piel factitive/intensive, Niphal passive/divine-passive, Hiphil causative, &amp; Hithpael shifts.</div>
+        <div class="legend-item"><span class="legend-swatch c-clue">Textual &amp; Lexical Clues</span><br><em>Leitwörter</em>, covenant-treaty &amp; Torah terms, Shema/election roots, &amp; textual cruxes.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="p1" class="sec">
+    <h2>Part 1 · Succession to Joshua, Writing of the Torah, and the Septennial Hakhel Assembly</h2>
+    <p class="part-subtitle">Deut 31:1–13</p>
+
+    <div class="hebrew-block">
+      <p class="hebrew-meta">Hebrew–English Interlinear (Westminster Leningrad Codex / OSHB &amp; Revised JPS) · Deut 31:1–13</p>
+      <div class="interlinear-list">
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">1</span><span class="hl c-way"><span class="hw" data-tip="יָלַךְ · to walk (literally or figuratively); causatively, to carry (in various senses)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיֵּ֖לֶךְ</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֑ה</span> <span class="hl c-way"><span class="hw" data-tip="דָבַר · perhaps properly, to arrange; but used figuratively (of words), to speak; rarely (in...
+Conj. + Piel wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Piel) advancing sequential action">וַיְדַבֵּ֛ר</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="דָּבָר · a word; by implication, a matter (as spoken of) or thing; adverbially, a cause
+Art. + Noun (common) masc. pl. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַדְּבָרִ֥ים</span></span> <span class="hw" data-tip="אֵלֶּה · these or those
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הָאֵ֖לֶּה</span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵֽל</span></p>
+          <p class="il-en"><span class="il-vnum">31:1</span>Moses went and spoke these things to all Israel.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">2</span><span class="hl c-way"><span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיֹּ֣אמֶר</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep. + Pron. suf. 3mp
+Syntax: Nominal or particle constituent in clause structure">אֲלֵהֶ֗ם</span> <span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בֶּן</span> <span class="hw" data-tip="מֵאָה · a hundred; also as a multiplicative and a fraction
+Adj. (cardinal)
+Syntax: Nominal or particle constituent in clause structure">מֵאָה֩</span> <span class="hw" data-tip="עֶשְׂרִים · twenty; also (ordinal) twentieth
+Conj. + Adj. (cardinal)
+Syntax: Nominal or particle constituent in clause structure">וְעֶשְׂרִ֨ים</span> <span class="hw" data-tip="שָׁנֶה · a year (as a revolution of time)
+Noun (common) fem. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">שָׁנָ֤ה</span> <span class="hw" data-tip="אָנֹכִי · I
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">אָנֹכִי֙</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Art. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַיּ֔וֹם</span></span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">לֹא</span> <span class="hw" data-tip="יָכֹל · to be able, literally (can, could) or morally (may, might)
+Qal imperfect (yiqtol) 1cs
+Syntax: Qal imperfect (yiqtol) marking clause predicate">אוּכַ֥ל</span> <span class="hw" data-tip="עוֹד · properly, iteration or continuance; used only adverbially (with or without...
+Adv.
+Syntax: Nominal or particle constituent in clause structure">ע֖וֹד</span> <span class="hw" data-tip="יָצָא · to go (causatively, bring) out, in a great variety of applications, literally and...
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לָצֵ֣את</span> <span class="hw" data-tip="בּוֹא · to go or come (in a wide variety of applications)
+Conj. + Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">וְלָב֑וֹא</span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Conj. + Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">וַֽיהוָה֙</span></span> <span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Qal perfect (qatal) 3ms
+Syntax: Qal perfect (qatal) marking clause predicate">אָמַ֣ר</span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep. + Pron. suf. 1cs
+Syntax: Nominal or particle constituent in clause structure">אֵלַ֔י</span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">לֹ֥א</span> <span class="hl c-clue"><span class="hw" data-tip="עָבַר · to cross over; used very widely of any transition (literal or figurative;...
+Qal imperfect (yiqtol) 2ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">תַעֲבֹ֖ר</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="יַרְדֵּן · Jarden, the principal river of Palestine
+Art. + Proper noun
+Syntax: Nominal or particle constituent in clause structure">הַיַּרְדֵּ֥ן</span> <span class="hw" data-tip="זֶה · the masculine demonstrative pronoun, this or that
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֶּֽה</span></p>
+          <p class="il-en"><span class="il-vnum">31:2</span>He said to them: I am now one hundred and twenty years old, I can no longer be active. Moreover, GOD has said to me, “You shall not go across yonder Jordan.”</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">3</span><span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֨ה</span></span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr. + Pron. suf. 2ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהֶ֜יךָ</span></span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">ה֣וּא</span> <span class="hl c-disj"><span class="hw" data-tip="עָבַר · to cross over; used very widely of any transition (literal or figurative;...
+Qal active participle msa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">עֹבֵ֣ר</span></span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Prep. + Noun (common) both pl. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">לְפָנֶ֗יךָ</span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">הֽוּא</span> <span class="hl c-stem"><span class="hw" data-tip="שָׁמַד · to desolate
+Hiphil imperfect (yiqtol) 3ms
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">יַשְׁמִ֞יד</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="גּוֹי · a foreign nation; hence, a Gentile; also (figuratively) a troop of animals, or a...
+Art. + Noun (common) masc. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">הַגּוֹיִ֥ם</span> <span class="hw" data-tip="אֵלֶּה · these or those
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הָאֵ֛לֶּה</span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Prep. + Prep. + Noun (common) both pl. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">מִלְּפָנֶ֖יךָ</span> <span class="hl c-way"><span class="hw" data-tip="יָרַשׁ · to occupy (by driving out previous tenants, and possessing in their place); by...
+Conj. + Qal weqatal (waw-consecutive) 2ms + Pron. suf. 3mp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וִֽירִשְׁתָּ֑ם</span></span> <span class="hw" data-tip="יְהוֹשׁוּעַ · Jehoshua (i.e. Joshua), the Jewish leader
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יְהוֹשֻׁ֗עַ</span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">ה֚וּא</span> <span class="hl c-disj"><span class="hw" data-tip="עָבַר · to cross over; used very widely of any transition (literal or figurative;...
+Qal active participle msa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">עֹבֵ֣ר</span></span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Prep. + Noun (common) both pl. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">לְפָנֶ֔יךָ</span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Prep. + Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">כַּאֲשֶׁ֖ר</span> <span class="hl c-stem"><span class="hw" data-tip="דָבַר · perhaps properly, to arrange; but used figuratively (of words), to speak; rarely (in...
+Piel perfect (qatal) 3ms
+Syntax: Marked Piel perfect (qatal) signaling causative, intensive, or passive nuance">דִּבֶּ֥ר</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָֽה</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:3</span>It is indeed the ETERNAL your God who will cross over before you, and who will wipe out those nations from your path; and you shall dispossess them. Joshua is the one who shall cross before you, as GOD has spoken.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">4</span><span class="hl c-way"><span class="hw" data-tip="עָשָׂה · to do or make, in the broadest sense and widest application
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְעָשָׂ֤ה</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָה֙</span></span> <span class="hw" data-tip="לָהֶ֔ם
+Prep. + Pron. suf. 3mp
+Syntax: Nominal or particle constituent in clause structure">לָהֶ֔ם</span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Prep. + Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">כַּאֲשֶׁ֣ר</span> <span class="hw" data-tip="עָשָׂה · to do or make, in the broadest sense and widest application
+Qal perfect (qatal) 3ms
+Syntax: Qal perfect (qatal) marking clause predicate">עָשָׂ֗ה</span> <span class="hw" data-tip="סִיחוֹן · Sichon, an Amoritish king
+Prep. + Proper noun
+Syntax: Nominal or particle constituent in clause structure">לְסִיח֥וֹן</span> <span class="hw" data-tip="עוֹג · Og, a king of Bashan
+Conj. + Prep. + Proper noun
+Syntax: Nominal or particle constituent in clause structure">וּלְע֛וֹג</span> <span class="hw" data-tip="מֶלֶךְ · a king
+Noun (common) masc. pl. cstr.
+Syntax: Construct-chain noun governing following genitive">מַלְכֵ֥י</span> <span class="hw" data-tip="אֱמֹרִי · an Emorite, one of the Canaanitish tribes
+Art. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הָאֱמֹרִ֖י</span> <span class="hl c-clue"><span class="hw" data-tip="אֶרֶץ · the earth (at large, or partitively a land)
+Conj. + Prep. + Noun (common) both sg. cstr. + Pron. suf. 3mp
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">וּלְאַרְצָ֑ם</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֥ר</span> <span class="hl c-stem"><span class="hw" data-tip="שָׁמַד · to desolate
+Hiphil perfect (qatal) 3ms
+Syntax: Marked Hiphil perfect (qatal) signaling causative, intensive, or passive nuance">הִשְׁמִ֖יד</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 3mp
+Syntax: Marks definite accusative direct object">אֹתָֽם</span></p>
+          <p class="il-en"><span class="il-vnum">31:4</span>GOD will do to them as was done to Sihon and Og, kings of the Amorites, and to their countries, when they were wiped out.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">5</span><span class="hl c-way"><span class="hw" data-tip="נָתַן · to give, used with greatest latitude of application (put, make, etc.)
+Conj. + Qal weqatal (waw-consecutive) 3ms + Pron. suf. 3mp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וּנְתָנָ֥ם</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֖ה</span></span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Prep. + Noun (common) both pl. cstr. + Pron. suf. 2mp
+Syntax: Construct-chain noun governing following genitive">לִפְנֵיכֶ֑ם</span> <span class="hl c-way"><span class="hw" data-tip="עָשָׂה · to do or make, in the broadest sense and widest application
+Conj. + Qal weqatal (waw-consecutive) 2mp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וַעֲשִׂיתֶ֣ם</span></span> <span class="hw" data-tip="לָהֶ֔ם
+Prep. + Pron. suf. 3mp
+Syntax: Nominal or particle constituent in clause structure">לָהֶ֔ם</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כְּכָל</span> <span class="hl c-clue"><span class="hw" data-tip="מִצְוָה · a command, whether human or divine (collectively, the Law)
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַמִּצְוָ֔ה</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֥ר</span> <span class="hl c-stem"><span class="hw" data-tip="צָוָה · (intensively) to constitute, enjoin
+Piel perfect (qatal) 1cs
+Syntax: Marked Piel perfect (qatal) signaling causative, intensive, or passive nuance">צִוִּ֖יתִי</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 2mp
+Syntax: Marks definite accusative direct object">אֶתְכֶֽם</span></p>
+          <p class="il-en"><span class="il-vnum">31:5</span>GOD will deliver them up to you, and you shall deal with them in full accordance with the Instruction that I have enjoined upon you.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">6</span><span class="hl c-vol"><span class="hw" data-tip="חָזַק · to fasten upon; hence, to seize, be strong (figuratively, courageous, causatively...
+Qal imperative 2mp
+Syntax: Volitional imperative (Qal) issuing direct covenant command">חִזְק֣וּ</span></span> <span class="hl c-vol"><span class="hw" data-tip="אָמַץ · to be alert, physically (on foot) or mentally (in courage)
+Conj. + Qal imperative 2mp
+Syntax: Volitional imperative (Qal) issuing direct covenant command">וְאִמְצ֔וּ</span></span> <span class="hw" data-tip="אַל · not (the qualified negation, used as a deprecative); once (Job 24:25) as a noun, nothing
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">אַל</span> <span class="hl c-vol"><span class="hw" data-tip="יָרֵא · to fear; morally to revere; causatively to frighten
+Qal jussive 2mp
+Syntax: Volitional jussive (Qal) expressing exhortation or wish">תִּֽירְא֥וּ</span></span> <span class="hw" data-tip="אַל · not (the qualified negation, used as a deprecative); once (Job 24:25) as a noun, nothing
+Conj. + Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">וְאַל</span> <span class="hl c-vol"><span class="hw" data-tip="עָרַץ · to awe or (intransitive) to dread; hence, to harass
+Qal jussive 2mp
+Syntax: Volitional jussive (Qal) expressing exhortation or wish">תַּעַרְצ֖וּ</span></span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Prep. + Noun (common) both pl. cstr. + Pron. suf. 3mp
+Syntax: Construct-chain noun governing following genitive">מִפְּנֵיהֶ֑ם</span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֣י</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֣ה</span></span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr. + Pron. suf. 2ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהֶ֗יךָ</span></span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">ה֚וּא</span> <span class="hl c-disj"><span class="hw" data-tip="הָלַךְ · to walk (in a great variety of applications, literally and figuratively)
+Art. + Qal active participle msa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">הַהֹלֵ֣ךְ</span></span> <span class="hw" data-tip="עִם · adverb or preposition, with (i.e. in conjunction with), in varied applications;...
+Prep. + Pron. suf. 2fs
+Syntax: Nominal or particle constituent in clause structure">עִמָּ֔ךְ</span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">לֹ֥א</span> <span class="hl c-stem"><span class="hw" data-tip="רָפָה · to slacken (in many applications, literal or figurative)
+Hiphil imperfect (yiqtol) 3ms + Pron. suf. 2ms
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">יַרְפְּךָ֖</span></span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Conj. + Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">וְלֹ֥א</span> <span class="hw" data-tip="עָזַב · to loosen, i.e. relinquish, permit, etc.
+Qal imperfect (yiqtol) 3ms + Pron. suf. 2ms
+Syntax: Qal imperfect (yiqtol) marking clause predicate">יַעַזְבֶֽךָּ</span></p>
+          <p class="il-en"><span class="il-vnum">31:6</span>Be strong and resolute; be not in fear or in dread of them, for it is indeed the ETERNAL your God who marches with you; who will not fail you or forsake you.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">7</span><span class="hl c-way"><span class="hw" data-tip="קָרָא · to call out to (i.e. properly, address by name, but used in a wide variety of...
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיִּקְרָ֨א</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֜ה</span> <span class="hw" data-tip="יְהוֹשׁוּעַ · Jehoshua (i.e. Joshua), the Jewish leader
+Prep. + Proper noun
+Syntax: Nominal or particle constituent in clause structure">לִֽיהוֹשֻׁ֗עַ</span> <span class="hl c-way"><span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיֹּ֨אמֶר</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep. + Pron. suf. 3ms
+Syntax: Nominal or particle constituent in clause structure">אֵלָ֜יו</span> <span class="hw" data-tip="עַיִן · an eye (literally or figuratively); by analogy, a fountain (as the eye of the landscape)
+Prep. + Noun (common) both du. cstr.
+Syntax: Construct-chain noun governing following genitive">לְעֵינֵ֣י</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָל</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵ֘ל</span> <span class="hl c-vol"><span class="hw" data-tip="חָזַק · to fasten upon; hence, to seize, be strong (figuratively, courageous, causatively...
+Qal imperative 2ms
+Syntax: Volitional imperative (Qal) issuing direct covenant command">חֲזַ֣ק</span></span> <span class="hl c-vol"><span class="hw" data-tip="אָמַץ · to be alert, physically (on foot) or mentally (in courage)
+Conj. + Qal imperative 2ms
+Syntax: Volitional imperative (Qal) issuing direct covenant command">וֶאֱמָץ֒</span></span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֣י</span></span> <span class="hw" data-tip="אַתָּה · thou and thee, or (plural) ye and you
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">אַתָּ֗ה</span> <span class="hw" data-tip="בּוֹא · to go or come (in a wide variety of applications)
+Qal imperfect (yiqtol) 2ms
+Syntax: Qal imperfect (yiqtol) marking clause predicate">תָּבוֹא֙</span> <span class="hw" data-tip="אֵת · properly, nearness (used only as a preposition or an adverb), near; hence,...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶת</span> <span class="hw" data-tip="עַם · a people (as a congregated unit); specifically, a tribe (as those of Israel); hence...
+Art. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הָעָ֣ם</span> <span class="hw" data-tip="זֶה · the masculine demonstrative pronoun, this or that
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֶּ֔ה</span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hl c-clue"><span class="hw" data-tip="אֶרֶץ · the earth (at large, or partitively a land)
+Art. + Noun (common) both sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הָאָ֕רֶץ</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֨ר</span> <span class="hl c-stem"><span class="hw" data-tip="שָׁבַע · to seven oneself, i.e. swear (as if by repeating a declaration seven times)
+Niphal perfect (qatal) 3ms
+Syntax: Marked Niphal perfect (qatal) signaling causative, intensive, or passive nuance">נִשְׁבַּ֧ע</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֛ה</span></span> <span class="hw" data-tip="אָב · father, in a literal and immediate, or figurative and remote application
+Prep. + Noun (common) masc. pl. cstr. + Pron. suf. 3mp
+Syntax: Construct-chain noun governing following genitive">לַאֲבֹתָ֖ם</span> <span class="hw" data-tip="נָתַן · to give, used with greatest latitude of application (put, make, etc.)
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לָתֵ֣ת</span> <span class="hw" data-tip="לָהֶ֑ם
+Prep. + Pron. suf. 3mp
+Syntax: Nominal or particle constituent in clause structure">לָהֶ֑ם</span> <span class="hw" data-tip="אַתָּה · thou and thee, or (plural) ye and you
+Conj. + Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">וְאַתָּ֖ה</span> <span class="hl c-stem"><span class="hw" data-tip="נָחַל · to inherit (as a (figurative) mode of descent), or (generally) to occupy;...
+Hiphil imperfect (yiqtol) 2ms + Pron. suf. 3fs
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">תַּנְחִילֶ֥נָּה</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 3mp
+Syntax: Marks definite accusative direct object">אוֹתָֽם</span></p>
+          <p class="il-en"><span class="il-vnum">31:7</span>Then Moses called Joshua and said to him in the sight of all Israel: “Be strong and resolute, for it is you who shall go with this people into the land that GOD swore to their fathers to give them, and it is you who shall apportion it to them.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">8</span><span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Conj. + Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">וַֽיהוָ֞ה</span></span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">ה֣וּא</span> <span class="hl c-disj"><span class="hw" data-tip="הָלַךְ · to walk (in a great variety of applications, literally and figuratively)
+Art. + Qal active participle msa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">הַהֹלֵ֣ךְ</span></span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Prep. + Noun (common) both pl. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">לְפָנֶ֗יךָ</span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">ה֚וּא</span> <span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Qal imperfect (yiqtol) 3ms
+Syntax: Qal imperfect (yiqtol) marking clause predicate">יִהְיֶ֣ה</span> <span class="hw" data-tip="עִם · adverb or preposition, with (i.e. in conjunction with), in varied applications;...
+Prep. + Pron. suf. 2fs
+Syntax: Nominal or particle constituent in clause structure">עִמָּ֔ךְ</span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">לֹ֥א</span> <span class="hl c-stem"><span class="hw" data-tip="רָפָה · to slacken (in many applications, literal or figurative)
+Hiphil imperfect (yiqtol) 3ms + Pron. suf. 2ms
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">יַרְפְּךָ֖</span></span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Conj. + Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">וְלֹ֣א</span> <span class="hw" data-tip="עָזַב · to loosen, i.e. relinquish, permit, etc.
+Qal imperfect (yiqtol) 3ms + Pron. suf. 2ms
+Syntax: Qal imperfect (yiqtol) marking clause predicate">יַֽעַזְבֶ֑ךָּ</span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">לֹ֥א</span> <span class="hl c-clue"><span class="hw" data-tip="יָרֵא · to fear; morally to revere; causatively to frighten
+Qal imperfect (yiqtol) 2ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">תִירָ֖א</span></span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Conj. + Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">וְלֹ֥א</span> <span class="hl c-stem"><span class="hw" data-tip="חָתַת · properly, to prostrate; hence, to break down, either (literally) by violence, or...
+Niphal imperfect (yiqtol) 2ms
+Syntax: Marked Niphal imperfect (yiqtol) signaling causative, intensive, or passive nuance">תֵחָֽת</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:8</span>And it is indeed GOD who will go before you, and be with you; and not fail you or forsake you. Fear not and be not dismayed!”</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">9</span><span class="hl c-way"><span class="hw" data-tip="כָּתַב · to grave, by implication, to write (describe, inscribe, prescribe, subscribe)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיִּכְתֹּ֣ב</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁה֮</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="תּוֹרָה · a precept or statute, especially the Decalogue or Pentateuch
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַתּוֹרָ֣ה</span></span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּאת֒</span> <span class="hl c-way"><span class="hw" data-tip="נָתַן · to give, used with greatest latitude of application (put, make, etc.)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms + Pron. suf. 3fs
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַֽיִּתְּנָ֗הּ</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hw" data-tip="כֹּהֵן · literally one officiating, a priest; also (by courtesy) an acting priest (although a...
+Art. + Noun (common) masc. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">הַכֹּהֲנִים֙</span> <span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Noun (common) masc. pl. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּנֵ֣י</span> <span class="hw" data-tip="לֵוִי · Levi, a son of Jacob
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">לֵוִ֔י</span> <span class="hl c-disj"><span class="hw" data-tip="נָשָׂא · to lift, in a great variety of applications, literal and figurative, absolute and...
+Art. + Qal active participle mpa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">הַנֹּ֣שְׂאִ֔ים</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="אָרוֹן · a box
+Noun (common) both sg. cstr.
+Syntax: Construct-chain noun governing following genitive">אֲר֖וֹן</span> <span class="hl c-clue"><span class="hw" data-tip="בְּרִית · a compact (because made by passing between pieces of flesh)
+Noun (common) fem. sg. cstr.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בְּרִ֣ית</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֑ה</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Conj. + Prep.
+Syntax: Nominal or particle constituent in clause structure">וְאֶל</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hw" data-tip="זָקֵן · old
+Adj.
+Syntax: Nominal or particle constituent in clause structure">זִקְנֵ֖י</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵֽל</span></p>
+          <p class="il-en"><span class="il-vnum">31:9</span>Moses wrote down this Teaching and gave it to the priests, sons of Levi, who carried the Ark of GOD’s Covenant, and to all the elders of Israel.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">10</span><span class="hl c-way"><span class="hw" data-tip="צָוָה · (intensively) to constitute, enjoin
+Conj. + Piel wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Piel) advancing sequential action">וַיְצַ֥ו</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֖ה</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 3mp
+Syntax: Marks definite accusative direct object">אוֹתָ֣ם</span> <span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לֵאמֹ֑ר</span> <span class="hw" data-tip="קֵץ · an extremity; adverbially (with prepositional prefix) after
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">מִקֵּ֣ץ</span> <span class="hw" data-tip="שֶׁבַע · seven (as the sacred full one); also (adverbially) seven times; by implication, a...
+Adj. (cardinal)
+Syntax: Nominal or particle constituent in clause structure">שֶׁ֣בַע</span> <span class="hw" data-tip="שָׁנֶה · a year (as a revolution of time)
+Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">שָׁנִ֗ים</span> <span class="hw" data-tip="מוֹעֵד · properly, an appointment, i.e. a fixed time or season; specifically, a festival;...
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּמֹעֵ֛ד</span> <span class="hw" data-tip="שָׁנֶה · a year (as a revolution of time)
+Noun (common) fem. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">שְׁנַ֥ת</span> <span class="hw" data-tip="שְׁמִטָּה · remission (of debt) or suspension of labor)
+Art. + Noun (common) fem. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הַשְּׁמִטָּ֖ה</span> <span class="hw" data-tip="חַג · a festival, or a victim therefor
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּחַ֥ג</span> <span class="hw" data-tip="סֻכָּה · a hut or lair
+Art. + Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">הַסֻּכּֽוֹת</span></p>
+          <p class="il-en"><span class="il-vnum">31:10</span>And Moses instructed them as follows: Every seventh year, the year set for remission, at the Feast of Booths,</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">11</span><span class="hw" data-tip="בּוֹא · to go or come (in a wide variety of applications)
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">בְּב֣וֹא</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָל</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵ֗ל</span> <span class="hl c-stem"><span class="hw" data-tip="רָאָה · to see, literally or figuratively (in numerous applications, direct and implied,...
+Prep. + Niphal infinitive construct
+Syntax: Marked Niphal infinitive construct signaling causative, intensive, or passive nuance">לֵרָאוֹת֙</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Noun (common) both pl. cstr.
+Syntax: Construct-chain noun governing following genitive">פְּנֵי֙</span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֣ה</span></span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr. + Pron. suf. 2ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהֶ֔יךָ</span></span> <span class="hl c-clue"><span class="hw" data-tip="מָקוֹם · properly, a standing, i.e. a spot; but used widely of a locality (general or...
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בַּמָּק֖וֹם</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֣ר</span> <span class="hl c-clue"><span class="hw" data-tip="בָּחַר · properly, to try, i.e. (by implication) select
+Qal imperfect (yiqtol) 3ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יִבְחָ֑ר</span></span> <span class="hw" data-tip="קָרָא · to call out to (i.e. properly, address by name, but used in a wide variety of...
+Qal imperfect (yiqtol) 2ms
+Syntax: Qal imperfect (yiqtol) marking clause predicate">תִּקְרָ֞א</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="תּוֹרָה · a precept or statute, especially the Decalogue or Pentateuch
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַתּוֹרָ֥ה</span></span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּ֛את</span> <span class="hw" data-tip="נֶגֶד · a front, i.e. part opposite; specifically a counterpart, or mate; usually...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">נֶ֥גֶד</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵ֖ל</span> <span class="hw" data-tip="אֹזֶן · broadness. i.e. (concrete) the ear (from its form in man)
+Prep. + Noun (common) fem. du. cstr. + Pron. suf. 3mp
+Syntax: Construct-chain noun governing following genitive">בְּאָזְנֵיהֶֽם</span></p>
+          <p class="il-en"><span class="il-vnum">31:11</span>when all Israel comes to appear before the ETERNAL your God in the place that [God] will choose, you shall read this Teaching aloud in the presence of all Israel.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">12</span><span class="hl c-vol"><span class="hw" data-tip="קָהַל · to convoke
+Hiphil imperative 2ms
+Syntax: Volitional imperative (Hiphil) issuing direct covenant command">הַקְהֵ֣ל</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="עַם · a people (as a congregated unit); specifically, a tribe (as those of Israel); hence...
+Art. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הָעָ֗ם</span> <span class="hw" data-tip="אִישׁ · a man as an individual or a male person; often used as an adjunct to a more definite...
+Art. + Noun (common) masc. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">הָֽאֲנָשִׁ֤ים</span> <span class="hw" data-tip="אִשָּׁה · a woman
+Conj. + Art. + Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">וְהַנָּשִׁים֙</span> <span class="hw" data-tip="טַף · a family (mostly used collectively in the singular)
+Conj. + Art. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">וְהַטַּ֔ף</span> <span class="hl c-clue"><span class="hw" data-tip="גֵּר · properly, a guest; by implication, a foreigner
+Conj. + Noun (common) masc. sg. cstr. + Pron. suf. 2ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">וְגֵרְךָ֖</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֣ר</span> <span class="hw" data-tip="שַׁעַר · an opening, i.e. door or gate
+Prep. + Noun (common) masc. pl. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">בִּשְׁעָרֶ֑יךָ</span> <span class="hw" data-tip="מַעַן · properly, heed, i.e. purpose; used only adverbially, on account of (as a motive or...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">לְמַ֨עַן</span> <span class="hl c-clue"><span class="hw" data-tip="שָׁמַע · to hear intelligently (often with implication of attention, obedience, etc.;...
+Qal imperfect (yiqtol) 3mp
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יִשְׁמְע֜וּ</span></span> <span class="hw" data-tip="מַעַן · properly, heed, i.e. purpose; used only adverbially, on account of (as a motive or...
+Conj. + Prep.
+Syntax: Nominal or particle constituent in clause structure">וּלְמַ֣עַן</span> <span class="hw" data-tip="לָמַד · properly, to goad, i.e. (by implication) to teach (the rod being an Oriental incentive)
+Qal imperfect (yiqtol) 3mp
+Syntax: Qal imperfect (yiqtol) marking clause predicate">יִלְמְד֗וּ</span> <span class="hl c-way"><span class="hw" data-tip="יָרֵא · to fear; morally to revere; causatively to frighten
+Conj. + Qal weqatal (waw-consecutive) 3cp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְיָֽרְאוּ֙</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֣ה</span></span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr. + Pron. suf. 2mp
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹֽהֵיכֶ֔ם</span></span> <span class="hl c-way"><span class="hw" data-tip="שָׁמַר · properly, to hedge about (as with thorns), i.e. guard; generally, to protect, attend...
+Conj. + Qal weqatal (waw-consecutive) 3cp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְשָֽׁמְר֣וּ</span></span> <span class="hw" data-tip="עָשָׂה · to do or make, in the broadest sense and widest application
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לַעֲשׂ֔וֹת</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hl c-clue"><span class="hw" data-tip="דָּבָר · a word; by implication, a matter (as spoken of) or thing; adverbially, a cause
+Noun (common) masc. pl. cstr.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">דִּבְרֵ֖י</span></span> <span class="hl c-clue"><span class="hw" data-tip="תּוֹרָה · a precept or statute, especially the Decalogue or Pentateuch
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַתּוֹרָ֥ה</span></span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּֽאת</span></p>
+          <p class="il-en"><span class="il-vnum">31:12</span>Gather the people; men, women, children, and the strangers in your communities; that they may hear and so learn to revere the ETERNAL your God and to observe faithfully every word of this Teaching.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">13</span><span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Conj. + Noun (common) masc. pl. cstr. + Pron. suf. 3mp
+Syntax: Construct-chain noun governing following genitive">וּבְנֵיהֶ֞ם</span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֣ר</span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">לֹֽא</span> <span class="hw" data-tip="יָדַע · to know (properly, to ascertain by seeing); used in a great variety of senses,...
+Qal perfect (qatal) 3cp
+Syntax: Qal perfect (qatal) marking clause predicate">יָדְע֗וּ</span> <span class="hl c-clue"><span class="hw" data-tip="שָׁמַע · to hear intelligently (often with implication of attention, obedience, etc.;...
+Qal imperfect (yiqtol) 3mp
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יִשְׁמְעוּ֙</span></span> <span class="hl c-way"><span class="hw" data-tip="לָמַד · properly, to goad, i.e. (by implication) to teach (the rod being an Oriental incentive)
+Conj. + Qal weqatal (waw-consecutive) 3cp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְלָ֣מְד֔וּ</span></span> <span class="hl c-clue"><span class="hw" data-tip="יָרֵא · to fear; morally to revere; causatively to frighten
+Prep. + Qal infinitive construct
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">לְיִרְאָ֖ה</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֣ה</span></span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr. + Pron. suf. 2mp
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהֵיכֶ֑ם</span></span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Art. + Noun (common) masc. pl. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַיָּמִ֗ים</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֨ר</span> <span class="hw" data-tip="אַתָּה · thou and thee, or (plural) ye and you
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">אַתֶּ֤ם</span> <span class="hl c-clue"><span class="hw" data-tip="חַי · alive; hence, raw (flesh); fresh (plant, water, year), strong; also (as noun,...
+Adj.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">חַיִּים֙</span></span> <span class="hw" data-tip="עַל · above, over, upon, or against (yet always in this last relation with a downward...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עַל</span> <span class="hl c-clue"><span class="hw" data-tip="אֲדָמָה · soil (from its general redness)
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הָ֣אֲדָמָ֔ה</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֨ר</span> <span class="hw" data-tip="אַתָּה · thou and thee, or (plural) ye and you
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">אַתֶּ֜ם</span> <span class="hl c-disj"><span class="hw" data-tip="עָבַר · to cross over; used very widely of any transition (literal or figurative;...
+Qal active participle mpa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">עֹבְרִ֧ים</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="יַרְדֵּן · Jarden, the principal river of Palestine
+Art. + Proper noun
+Syntax: Nominal or particle constituent in clause structure">הַיַּרְדֵּ֛ן</span> <span class="hw" data-tip="שָׁם · there (transferring to time) then; often thither, or thence
+Adv. + Directional he
+Syntax: Nominal or particle constituent in clause structure">שָׁ֖מָּה</span> <span class="hl c-clue"><span class="hw" data-tip="יָרַשׁ · to occupy (by driving out previous tenants, and possessing in their place); by...
+Prep. + Qal infinitive construct + Pron. suf. 3fs
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">לְרִשְׁתָּֽהּ</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:13</span>Their children, too, who have not had the experience, shall hear and learn to revere the ETERNAL your God as long as they live in the land that you are about to cross the Jordan to possess.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="commentary-layout">
+      <div class="commentary-main">
+        <h3>Setting &amp; Literary Movement</h3>
+        <p>The plains of Moab on the final day of Moses&#x27; life, where the aging mediator addresses all Israel and transfers both executive leadership to Joshua and textual custody of the Torah to the Levitical priests and elders, instituting the inclusive septennial Hakhel reading.</p>
+        <h3>Verse-by-Verse Exposition</h3>
+        <p><span class="vref">31:1–8</span>The opening verb vayeilech (&#x27;and he went&#x27;) signals Moses&#x27; deliberate final movement among the assembled tribes to inaugurate the transfer of authority. Declaring himself one hundred and twenty years old and no longer able &#x27;to go out and come in&#x27; (latset velavo), Moses uses an established idiom for active military and administrative leadership rather than physical decrepitude (cf. Deut 34:7). He grounds Israel&#x27;s courage not in human continuity but in divine presence: YHWH himself crosses over ahead of the people, while Joshua serves as the human instrument of conquest, repeating the earlier victories over Sihon and Og. The paired charge chazaq ve&#x27;emats (&#x27;be strong and resolute&#x27;), delivered first to the whole congregation (v. 6) and then publicly to Joshua (v. 7), echoes royal and military installation formulas across the ancient Near East and anticipates the opening refrain of Joshua 1:6–9. By assuring both nation and leader that YHWH will neither fail nor forsake them, Moses frames succession as theological continuity under a single divine suzerain.</p>
+        <p><span class="vref">31:9–13</span>Immediately after commissioning Joshua, Moses inscribes &#x27;this Torah&#x27; and entrusts the scroll to the Levitical priests who bear the ark of the covenant and to all the elders of Israel. This dual custody ensures that covenant law belongs neither exclusively to a royal court nor solely to a closed priestly guild. Moses mandates a public convocation every seventh year, during the Feast of Booths in the year of debt release (shemittah), at the central sanctuary. Known in later Jewish tradition as Hakhel (&#x27;Assemble&#x27;), this gathering explicitly includes men, women, children (taf), and the resident alien (ger) within Israel&#x27;s gates. The stated pedagogical sequence (hear, learn, fear YHWH, and carefully observe every word) treats covenant literacy as a multigenerational, socially inclusive discipline. In particular, the presence of children who &#x27;do not yet know&#x27; anchors collective memory in recurring liturgical performance, ensuring that each new generation encounters the covenant anew at the very moment of social and economic release.</p>
+      </div>
+      <aside class="marginalia">
+        <div class="marginalia-block">
+          <h4>Ancient Near Eastern Treaty Reading Protocols</h4>
+          <p>Hittite suzerainty treaties from the Late Bronze Age routinely required periodic public reading of the treaty tablet before the vassal king and his subjects so that obligations would not lapse into oblivion. Deuteronomy 31:10–13 adapts this diplomatic convention into a democratized liturgical festival, addressing the entire populace rather than a royal elite alone.</p>
+        </div>
+        <div class="marginalia-block">
+          <h4>Rabbinic Exegesis of the Inclusive Hakhel Assembly</h4>
+          <p>Commenting on Deuteronomy 31:12, Rashi (citing b. Chagigah 3a) distinguishes the purpose of each summoned group: men came to study, women came to listen, and small children were brought in order to bestow merit upon those who carried them. This classical reading underscores that covenant formation begins through embodied communal participation prior to full cognitive comprehension.</p>
+        </div>
+      </aside>
+    </div>
+
+    <blockquote class="theology">Because human mediators pass away, YHWH secures covenant fidelity through the dual institutions of divinely accompanied leadership and the recurring, socially inclusive public proclamation of written Torah.</blockquote>
+  </section>
+  <section id="p2" class="sec">
+    <h2>Part 2 · Tent of Meeting Theophany, Foretold Apostasy, Witness Song, and Depositing the Scroll Beside the Ark</h2>
+    <p class="part-subtitle">Deut 31:14–30</p>
+
+    <div class="hebrew-block">
+      <p class="hebrew-meta">Hebrew–English Interlinear (Westminster Leningrad Codex / OSHB &amp; Revised JPS) · Deut 31:14–30</p>
+      <div class="interlinear-list">
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">14</span><span class="hl c-way"><span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיֹּ֨אמֶר</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֜ה</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֗ה</span> <span class="hw" data-tip="הֵן · lo!; also (as expressing surprise) if
+Part. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הֵ֣ן</span> <span class="hw" data-tip="קָרַב · to approach (causatively, bring near) for whatever purpose
+Qal perfect (qatal) 3cp
+Syntax: Qal perfect (qatal) marking clause predicate">קָרְב֣וּ</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Noun (common) masc. pl. cstr. + Pron. suf. 2ms
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יָמֶיךָ֮</span></span> <span class="hw" data-tip="מוּת · to die (literally or figuratively); causatively, to kill
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לָמוּת֒</span> <span class="hl c-vol"><span class="hw" data-tip="קָרָא · to call out to (i.e. properly, address by name, but used in a wide variety of...
+Qal imperative 2ms
+Syntax: Volitional imperative (Qal) issuing direct covenant command">קְרָ֣א</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="יְהוֹשׁוּעַ · Jehoshua (i.e. Joshua), the Jewish leader
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יְהוֹשֻׁ֗עַ</span> <span class="hl c-vol"><span class="hw" data-tip="יָצַב · to place (any thing so as to stay); reflexively, to station, offer, continue
+Conj. + Hithpael imperative 2mp
+Syntax: Volitional imperative (Hithpael) issuing direct covenant command">וְהִֽתְיַצְּב֛וּ</span></span> <span class="hw" data-tip="אֹהֶל · a tent (as clearly conspicuous from a distance)
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּאֹ֥הֶל</span> <span class="hw" data-tip="מוֹעֵד · properly, an appointment, i.e. a fixed time or season; specifically, a festival;...
+Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">מוֹעֵ֖ד</span> <span class="hl c-way"><span class="hw" data-tip="צָוָה · (intensively) to constitute, enjoin
+Conj. + Piel wayyiqtol (waw-consecutive) 1cs + Pron. suf. 3ms
+Syntax: Mainline narrative wayyiqtol (Piel) advancing sequential action">וַאֲצַוֶּ֑נּוּ</span></span> <span class="hl c-way"><span class="hw" data-tip="יָלַךְ · to walk (literally or figuratively); causatively, to carry (in various senses)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיֵּ֤לֶךְ</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁה֙</span> <span class="hw" data-tip="יְהוֹשׁוּעַ · Jehoshua (i.e. Joshua), the Jewish leader
+Conj. + Proper noun
+Syntax: Nominal or particle constituent in clause structure">וִֽיהוֹשֻׁ֔עַ</span> <span class="hl c-way"><span class="hw" data-tip="יָצַב · to place (any thing so as to stay); reflexively, to station, offer, continue
+Conj. + Hithpael wayyiqtol (waw-consecutive) 3mp
+Syntax: Mainline narrative wayyiqtol (Hithpael) advancing sequential action">וַיִּֽתְיַצְּב֖וּ</span></span> <span class="hw" data-tip="אֹהֶל · a tent (as clearly conspicuous from a distance)
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּאֹ֥הֶל</span> <span class="hw" data-tip="מוֹעֵד · properly, an appointment, i.e. a fixed time or season; specifically, a festival;...
+Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">מוֹעֵֽד</span></p>
+          <p class="il-en"><span class="il-vnum">31:14</span>GOD said to Moses: The time is drawing near for you to die. Call Joshua and present yourselves in the Tent of Meeting, that I may instruct him. Moses and Joshua went and presented themselves in the Tent of Meeting.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">15</span><span class="hl c-way"><span class="hw" data-tip="רָאָה · to see, literally or figuratively (in numerous applications, direct and implied,...
+Conj. + Niphal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Niphal) advancing sequential action">וַיֵּרָ֧א</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֛ה</span></span> <span class="hw" data-tip="אֹהֶל · a tent (as clearly conspicuous from a distance)
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">בָּאֹ֖הֶל</span> <span class="hw" data-tip="עַמּוּד · a column (as standing); also a stand, i.e. platform
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּעַמּ֣וּד</span> <span class="hw" data-tip="עָנָן · a cloud (as covering the sky), i.e. the nimbus or thunder-cloud
+Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">עָנָ֑ן</span> <span class="hl c-way"><span class="hw" data-tip="עָמַד · to stand, in various relations (literal and figurative, intransitive and transitive)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיַּעֲמֹ֛ד</span></span> <span class="hw" data-tip="עַמּוּד · a column (as standing); also a stand, i.e. platform
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">עַמּ֥וּד</span> <span class="hw" data-tip="עָנָן · a cloud (as covering the sky), i.e. the nimbus or thunder-cloud
+Art. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הֶעָנָ֖ן</span> <span class="hw" data-tip="עַל · above, over, upon, or against (yet always in this last relation with a downward...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עַל</span> <span class="hw" data-tip="פֶּתַח · an opening (literally), i.e. door (gate) or entrance way
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">פֶּ֥תַח</span> <span class="hw" data-tip="אֹהֶל · a tent (as clearly conspicuous from a distance)
+Art. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הָאֹֽהֶל</span></p>
+          <p class="il-en"><span class="il-vnum">31:15</span>GOD appeared in the Tent, in a pillar of cloud, the pillar of cloud having come to rest at the entrance of the tent.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">16</span><span class="hl c-way"><span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיֹּ֤אמֶר</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָה֙</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֔ה</span> <span class="hw" data-tip="הִנֵּה · lo!
+Part. (demonstrative) + Pron. suf. 2ms
+Syntax: Nominal or particle constituent in clause structure">הִנְּךָ֥</span> <span class="hl c-disj"><span class="hw" data-tip="שָׁכַב · to lie down (for rest, sexual connection, decease or any other purpose)
+Qal active participle msa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">שֹׁכֵ֖ב</span></span> <span class="hw" data-tip="עִם · adverb or preposition, with (i.e. in conjunction with), in varied applications;...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עִם</span> <span class="hw" data-tip="אָב · father, in a literal and immediate, or figurative and remote application
+Noun (common) masc. pl. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">אֲבֹתֶ֑יךָ</span> <span class="hl c-way"><span class="hw" data-tip="קוּם · to rise (in various applications, literal, figurative, intensive and causative)
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְקָם֩</span></span> <span class="hw" data-tip="עַם · a people (as a congregated unit); specifically, a tribe (as those of Israel); hence...
+Art. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הָעָ֨ם</span> <span class="hw" data-tip="זֶה · the masculine demonstrative pronoun, this or that
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֶּ֜ה</span> <span class="hl c-way"><span class="hw" data-tip="זָנָה · to commit adultery (usually of the female, and less often of simple fornication,...
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְזָנָ֣ה</span></span> <span class="hw" data-tip="אַחַר · properly, the hind part; generally used as an adverb or conjunction, after (in...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אַחֲרֵ֣י</span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהֵ֣י</span></span> <span class="hw" data-tip="נֵכָר · foreign, or (concretely) a foreigner, or (abstractly) heathendom
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">נֵֽכַר</span> <span class="hl c-clue"><span class="hw" data-tip="אֶרֶץ · the earth (at large, or partitively a land)
+Art. + Noun (common) both sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הָאָ֗רֶץ</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֨ר</span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">ה֤וּא</span> <span class="hl c-disj"><span class="hw" data-tip="בּוֹא · to go or come (in a wide variety of applications)
+Qal active participle msa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">בָא</span></span> <span class="hw" data-tip="שָׁם · there (transferring to time) then; often thither, or thence
+Adv. + Directional he
+Syntax: Nominal or particle constituent in clause structure">שָׁ֨מָּה֙</span> <span class="hw" data-tip="קֶרֶב · properly, the nearest part, i.e. the center, whether literal, figurative or...
+Prep. + Noun (common) masc. sg. cstr. + Pron. suf. 3ms
+Syntax: Construct-chain noun governing following genitive">בְּקִרְבּ֔וֹ</span> <span class="hl c-way"><span class="hw" data-tip="עָזַב · to loosen, i.e. relinquish, permit, etc.
+Conj. + Qal weqatal (waw-consecutive) 3ms + Pron. suf. 1cs
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וַעֲזָבַ֕נִי</span></span> <span class="hl c-way"><span class="hw" data-tip="פָּרַר · to break up (usually figuratively), i.e. to violate, frustrate
+Conj. + Hiphil weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Hiphil) advancing covenant stipulation">וְהֵפֵר֙</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="בְּרִית · a compact (because made by passing between pieces of flesh)
+Noun (common) fem. sg. cstr. + Pron. suf. 1cs
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בְּרִיתִ֔י</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֥ר</span> <span class="hw" data-tip="כָּרַת · to cut (off, down or asunder); by implication, to destroy or consume; specifically,...
+Qal perfect (qatal) 1cs
+Syntax: Qal perfect (qatal) marking clause predicate">כָּרַ֖תִּי</span> <span class="hw" data-tip="אֵת · properly, nearness (used only as a preposition or an adverb), near; hence,...
+Prep. + Pron. suf. 3ms
+Syntax: Nominal or particle constituent in clause structure">אִתּֽוֹ</span></p>
+          <p class="il-en"><span class="il-vnum">31:16</span>GOD said to Moses: You are soon to rest with your ancestors. This people will thereupon go astray after the alien gods in their midst, in the land that they are about to enter; they will forsake Me and break My covenant that I made with them.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">17</span><span class="hl c-way"><span class="hw" data-tip="חָרָה · to glow or grow warm; figuratively (usually) to blaze up, of anger, zeal, jealousy
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְחָרָ֣ה</span></span> <span class="hw" data-tip="אַף · properly, the nose or nostril; hence, the face, and occasionally a person; also...
+Noun (common) masc. sg. cstr. + Pron. suf. 1cs
+Syntax: Construct-chain noun governing following genitive">אַפִּ֣י</span> <span class="hw" data-tip="ב֣וֹ
+Prep. + Pron. suf. 3ms
+Syntax: Nominal or particle constituent in clause structure">ב֣וֹ</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בַיּוֹם</span></span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Art. + Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">הַ֠הוּא</span> <span class="hl c-way"><span class="hw" data-tip="עָזַב · to loosen, i.e. relinquish, permit, etc.
+Conj. + Qal weqatal (waw-consecutive) 1cs + Pron. suf. 3mp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וַעֲזַבְתִּ֞ים</span></span> <span class="hl c-way"><span class="hw" data-tip="סָתַר · to hide (by covering), literally or figuratively
+Conj. + Hiphil weqatal (waw-consecutive) 1cs
+Syntax: Prescriptive/consecutive weqatal (Hiphil) advancing covenant stipulation">וְהִסְתַּרְתִּ֨י</span></span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Noun (common) both pl. cstr. + Pron. suf. 1cs
+Syntax: Construct-chain noun governing following genitive">פָנַ֤י</span> <span class="hw" data-tip="מֵהֶם֙
+Prep. + Pron. suf. 3mp
+Syntax: Nominal or particle constituent in clause structure">מֵהֶם֙</span> <span class="hl c-way"><span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְהָיָ֣ה</span></span> <span class="hw" data-tip="אָכַל · to eat (literally or figuratively)
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לֶֽאֱכֹ֔ל</span> <span class="hl c-way"><span class="hw" data-tip="מָצָא · properly, to come forth to, i.e. appear or exist; transitively, to attain, i.e. find...
+Conj. + Qal weqatal (waw-consecutive) 3cp + Pron. suf. 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וּמְצָאֻ֛הוּ</span></span> <span class="hw" data-tip="רַע · bad or (as noun) evil (natural or moral)
+Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">רָע֥וֹת</span> <span class="hw" data-tip="רַב · abundant (in quantity, size, age, number, rank, quality)
+Adj.
+Syntax: Nominal or particle constituent in clause structure">רַבּ֖וֹת</span> <span class="hw" data-tip="צָרָה · tightness (i.e. figuratively, trouble); transitively, a female rival
+Conj. + Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">וְצָר֑וֹת</span> <span class="hl c-way"><span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְאָמַר֙</span></span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בַּיּ֣וֹם</span></span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Art. + Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">הַה֔וּא</span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (interrogative) + Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">הֲלֹ֗א</span> <span class="hw" data-tip="עַל · above, over, upon, or against (yet always in this last relation with a downward...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עַ֣ל</span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּֽי</span></span> <span class="hw" data-tip="אַיִן · a nonentity; generally used as a negative particle
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">אֵ֤ין</span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr. + Pron. suf. 1cs
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהַי֙</span></span> <span class="hw" data-tip="קֶרֶב · properly, the nearest part, i.e. the center, whether literal, figurative or...
+Prep. + Noun (common) masc. sg. cstr. + Pron. suf. 1cs
+Syntax: Construct-chain noun governing following genitive">בְּקִרְבִּ֔י</span> <span class="hw" data-tip="מָצָא · properly, to come forth to, i.e. appear or exist; transitively, to attain, i.e. find...
+Qal perfect (qatal) 3cp + Pron. suf. 1cs
+Syntax: Qal perfect (qatal) marking clause predicate">מְצָא֖וּנִי</span> <span class="hw" data-tip="רַע · bad or (as noun) evil (natural or moral)
+Art. + Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">הָרָע֥וֹת</span> <span class="hw" data-tip="אֵלֶּה · these or those
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הָאֵֽלֶּה</span></p>
+          <p class="il-en"><span class="il-vnum">31:17</span>Then My anger will flare up against them, and I will abandon them and hide My countenance from them. They shall be ready prey; and many evils and troubles shall befall them. And they shall say on that day, “Surely it is because our God is not in our midst that these evils have befallen us.”</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">18</span><span class="hw" data-tip="אָנֹכִי · I
+Conj. + Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">וְאָנֹכִ֗י</span> <span class="hl c-vol"><span class="hw" data-tip="סָתַר · to hide (by covering), literally or figuratively
+Hiphil infinitive absolute
+Syntax: Infinitive absolute (Hiphil) marking emphatic assertion or obligation">הַסְתֵּ֨ר</span></span> <span class="hl c-stem"><span class="hw" data-tip="סָתַר · to hide (by covering), literally or figuratively
+Hiphil imperfect (yiqtol) 1cs
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">אַסְתִּ֤יר</span></span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Noun (common) both pl. cstr. + Pron. suf. 1cs
+Syntax: Construct-chain noun governing following genitive">פָּנַי֙</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בַּיּ֣וֹם</span></span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Art. + Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">הַה֔וּא</span> <span class="hw" data-tip="עַל · above, over, upon, or against (yet always in this last relation with a downward...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עַ֥ל</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hw" data-tip="רַע · bad or (as noun) evil (natural or moral)
+Art. + Noun (common) fem. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הָרָעָ֖ה</span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֣ר</span> <span class="hw" data-tip="עָשָׂה · to do or make, in the broadest sense and widest application
+Qal perfect (qatal) 3ms
+Syntax: Qal perfect (qatal) marking clause predicate">עָשָׂ֑ה</span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֣י</span></span> <span class="hw" data-tip="פָּנָה · to turn; by implication, to face, i.e. appear, look, etc.
+Qal perfect (qatal) 3ms
+Syntax: Qal perfect (qatal) marking clause predicate">פָנָ֔ה</span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהִ֖ים</span></span> <span class="hw" data-tip="אַחֵר · properly, hinder; generally, next, other, etc.
+Adj.
+Syntax: Nominal or particle constituent in clause structure">אֲחֵרִֽים</span></p>
+          <p class="il-en"><span class="il-vnum">31:18</span>Yet I will keep My countenance hidden on that day, because of all the evil they have done in turning to other gods.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">19</span><span class="hw" data-tip="עַתָּה · at this time, whether adverb, conjunction or expletive
+Conj. + Adv.
+Syntax: Nominal or particle constituent in clause structure">וְעַתָּ֗ה</span> <span class="hl c-vol"><span class="hw" data-tip="כָּתַב · to grave, by implication, to write (describe, inscribe, prescribe, subscribe)
+Qal imperative 2mp
+Syntax: Volitional imperative (Qal) issuing direct covenant command">כִּתְב֤וּ</span></span> <span class="hw" data-tip="לָכֶם֙
+Prep. + Pron. suf. 2mp
+Syntax: Nominal or particle constituent in clause structure">לָכֶם֙</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="שִׁיר · a song; abstractly, singing
+Art. + Noun (common) both sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הַשִּׁירָ֣ה</span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּ֔את</span> <span class="hl c-vol"><span class="hw" data-tip="לָמַד · properly, to goad, i.e. (by implication) to teach (the rod being an Oriental incentive)
+Conj. + Piel imperative 2ms + Pron. suf. 3fs
+Syntax: Volitional imperative (Piel) issuing direct covenant command">וְלַמְּדָ֥הּ</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Noun (common) masc. pl. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּנֵי</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵ֖ל</span> <span class="hl c-vol"><span class="hw" data-tip="שׂוּם · to put (used in a great variety of applications, literal, figurative, inferentially,...
+Qal imperative 2ms + Pron. suf. 3fs
+Syntax: Volitional imperative (Qal) issuing direct covenant command">שִׂימָ֣הּ</span></span> <span class="hw" data-tip="פֶּה · the mouth (as the means of blowing), whether literal or figurative (particularly...
+Prep. + Noun (common) masc. sg. cstr. + Pron. suf. 3mp
+Syntax: Construct-chain noun governing following genitive">בְּפִיהֶ֑ם</span> <span class="hw" data-tip="מַעַן · properly, heed, i.e. purpose; used only adverbially, on account of (as a motive or...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">לְמַ֨עַן</span> <span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Qal imperfect (yiqtol) 3fs
+Syntax: Qal imperfect (yiqtol) marking clause predicate">תִּהְיֶה</span> <span class="hw" data-tip="לִּ֜י
+Prep. + Pron. suf. 1cs
+Syntax: Nominal or particle constituent in clause structure">לִּ֜י</span> <span class="hw" data-tip="שִׁיר · a song; abstractly, singing
+Art. + Noun (common) both sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הַשִּׁירָ֥ה</span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּ֛את</span> <span class="hl c-clue"><span class="hw" data-tip="עֵד · concretely, a witness; abstractly, testimony; specifically, a recorder, i.e. prince
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">לְעֵ֖ד</span></span> <span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Prep. + Noun (common) masc. pl. cstr.
+Syntax: Construct-chain noun governing following genitive">בִּבְנֵ֥י</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵֽל</span></p>
+          <p class="il-en"><span class="il-vnum">31:19</span>Therefore, write down this poem and teach it to the people of Israel; put it in their mouths, in order that this poem may be My witness against the people of Israel.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">20</span><span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּֽי</span></span> <span class="hl c-stem"><span class="hw" data-tip="בּוֹא · to go or come (in a wide variety of applications)
+Hiphil imperfect (yiqtol) 1cs + Pron. suf. 3ms
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">אֲבִיאֶ֜נּוּ</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶֽל</span> <span class="hl c-clue"><span class="hw" data-tip="אֲדָמָה · soil (from its general redness)
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הָאֲדָמָ֣ה</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁר</span> <span class="hl c-stem"><span class="hw" data-tip="שָׁבַע · to seven oneself, i.e. swear (as if by repeating a declaration seven times)
+Niphal perfect (qatal) 1cs
+Syntax: Marked Niphal perfect (qatal) signaling causative, intensive, or passive nuance">נִשְׁבַּ֣עְתִּי</span></span> <span class="hw" data-tip="אָב · father, in a literal and immediate, or figurative and remote application
+Prep. + Noun (common) masc. pl. cstr. + Pron. suf. 3ms
+Syntax: Construct-chain noun governing following genitive">לַאֲבֹתָ֗יו</span> <span class="hl c-disj"><span class="hw" data-tip="זוּב · to flow freely (as water), i.e. (specifically) to have a (sexual) flux;...
+Qal active participle fsc
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">זָבַ֤ת</span></span> <span class="hw" data-tip="חָלָב · milk (as the richness of kine)
+Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">חָלָב֙</span> <span class="hw" data-tip="דְּבַשׁ · honey (from its stickiness); by analogy, syrup
+Conj. + Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">וּדְבַ֔שׁ</span> <span class="hl c-way"><span class="hw" data-tip="אָכַל · to eat (literally or figuratively)
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְאָכַ֥ל</span></span> <span class="hl c-way"><span class="hw" data-tip="שָׂבַע · to sate, i.e. fill to satisfaction (literally or figuratively)
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְשָׂבַ֖ע</span></span> <span class="hl c-way"><span class="hw" data-tip="דָּשֵׁן · to be fat; transitively, to fatten (or regard as fat); specifically to anoint;...
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְדָשֵׁ֑ן</span></span> <span class="hl c-way"><span class="hw" data-tip="פָּנָה · to turn; by implication, to face, i.e. appear, look, etc.
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וּפָנָ֞ה</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהִ֤ים</span></span> <span class="hw" data-tip="אַחֵר · properly, hinder; generally, next, other, etc.
+Adj.
+Syntax: Nominal or particle constituent in clause structure">אֲחֵרִים֙</span> <span class="hl c-way"><span class="hw" data-tip="עָבַד · to work (in any sense); by implication, to serve, till, (causatively) enslave, etc.
+Conj. + Qal weqatal (waw-consecutive) 3cp + Pron. suf. 3mp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וַעֲבָד֔וּם</span></span> <span class="hl c-way"><span class="hw" data-tip="נָאַץ · to scorn; or (in Ecclesiastes 12:5), by interchange for 5132, to bloom
+Conj. + Piel weqatal (waw-consecutive) 3cp + Pron. suf. 1cs
+Syntax: Prescriptive/consecutive weqatal (Piel) advancing covenant stipulation">וְנִ֣אֲצ֔וּנִי</span></span> <span class="hl c-way"><span class="hw" data-tip="פָּרַר · to break up (usually figuratively), i.e. to violate, frustrate
+Conj. + Hiphil weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Hiphil) advancing covenant stipulation">וְהֵפֵ֖ר</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="בְּרִית · a compact (because made by passing between pieces of flesh)
+Noun (common) fem. sg. cstr. + Pron. suf. 1cs
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בְּרִיתִֽי</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:20</span>When I bring them into the land flowing with milk and honey that I promised on oath to their fathers, and they eat their fill and grow fat and turn to other gods and serve them, spurning Me and breaking My covenant,</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">21</span><span class="hl c-way"><span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְ֠הָיָה</span></span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּֽי</span></span> <span class="hw" data-tip="מָצָא · properly, to come forth to, i.e. appear or exist; transitively, to attain, i.e. find...
+Qal imperfect (yiqtol) 3fp
+Syntax: Qal imperfect (yiqtol) marking clause predicate">תִמְצֶ֨אןָ</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 3ms
+Syntax: Marks definite accusative direct object">אֹת֜וֹ</span> <span class="hw" data-tip="רַע · bad or (as noun) evil (natural or moral)
+Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">רָע֣וֹת</span> <span class="hw" data-tip="רַב · abundant (in quantity, size, age, number, rank, quality)
+Adj.
+Syntax: Nominal or particle constituent in clause structure">רַבּוֹת֮</span> <span class="hw" data-tip="צָרָה · tightness (i.e. figuratively, trouble); transitively, a female rival
+Conj. + Noun (common) fem. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">וְצָרוֹת֒</span> <span class="hl c-way"><span class="hw" data-tip="עָנָה · properly, to eye or (generally) to heed, i.e. pay attention; by implication, to...
+Conj. + Qal weqatal (waw-consecutive) 3fs
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְ֠עָנְתָה</span></span> <span class="hw" data-tip="שִׁיר · a song; abstractly, singing
+Art. + Noun (common) both sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הַשִּׁירָ֨ה</span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּ֤את</span> <span class="hw" data-tip="פָּנִים · the face (as the part that turns); used in a great variety of applications...
+Prep. + Noun (common) both pl. cstr. + Pron. suf. 3ms
+Syntax: Construct-chain noun governing following genitive">לְפָנָיו֙</span> <span class="hl c-clue"><span class="hw" data-tip="עֵד · concretely, a witness; abstractly, testimony; specifically, a recorder, i.e. prince
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">לְעֵ֔ד</span></span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֛י</span></span> <span class="hw" data-tip="לֹא · not (the simple or abs. negation); by implication, no; often used with other particles
+Part. (negative)
+Syntax: Nominal or particle constituent in clause structure">לֹ֥א</span> <span class="hl c-stem"><span class="hw" data-tip="שָׁכַח · to mislay, i.e. to be oblivious of, from want of memory or attention
+Niphal imperfect (yiqtol) 3fs
+Syntax: Marked Niphal imperfect (yiqtol) signaling causative, intensive, or passive nuance">תִשָּׁכַ֖ח</span></span> <span class="hw" data-tip="פֶּה · the mouth (as the means of blowing), whether literal or figurative (particularly...
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">מִפִּ֣י</span> <span class="hw" data-tip="זֶרַע · seed; figuratively, fruit, plant, sowing-time, posterity
+Noun (common) masc. sg. cstr. + Pron. suf. 3ms
+Syntax: Construct-chain noun governing following genitive">זַרְע֑וֹ</span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֧י</span></span> <span class="hw" data-tip="יָדַע · to know (properly, to ascertain by seeing); used in a great variety of senses,...
+Qal perfect (qatal) 1cs
+Syntax: Qal perfect (qatal) marking clause predicate">יָדַ֣עְתִּי</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="יֵצֶר · a form; figuratively, conception (i.e. purpose)
+Noun (common) masc. sg. cstr. + Pron. suf. 3ms
+Syntax: Construct-chain noun governing following genitive">יִצְר֗וֹ</span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֨ר</span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">ה֤וּא</span> <span class="hl c-disj"><span class="hw" data-tip="עָשָׂה · to do or make, in the broadest sense and widest application
+Qal active participle msa
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">עֹשֶׂה֙</span></span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Art. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַיּ֔וֹם</span></span> <span class="hw" data-tip="טֶרֶם · properly, non-occurrence; used adverbially, not yet or before
+Prep. + Adv.
+Syntax: Nominal or particle constituent in clause structure">בְּטֶ֣רֶם</span> <span class="hl c-stem"><span class="hw" data-tip="בּוֹא · to go or come (in a wide variety of applications)
+Hiphil imperfect (yiqtol) 1cs + Pron. suf. 3ms
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">אֲבִיאֶ֔נּוּ</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hl c-clue"><span class="hw" data-tip="אֶרֶץ · the earth (at large, or partitively a land)
+Art. + Noun (common) both sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הָאָ֖רֶץ</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֥ר</span> <span class="hl c-stem"><span class="hw" data-tip="שָׁבַע · to seven oneself, i.e. swear (as if by repeating a declaration seven times)
+Niphal perfect (qatal) 1cs
+Syntax: Marked Niphal perfect (qatal) signaling causative, intensive, or passive nuance">נִשְׁבָּֽעְתִּי</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:21</span>and the many evils and troubles befall them; then this poem shall confront them as a witness, since it will never be lost from the mouth of their offspring. For I know what plans they are devising even now, before I bring them into the land that I promised on oath.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">22</span><span class="hl c-way"><span class="hw" data-tip="כָּתַב · to grave, by implication, to write (describe, inscribe, prescribe, subscribe)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיִּכְתֹּ֥ב</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֛ה</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="שִׁיר · a song; abstractly, singing
+Art. + Noun (common) both sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הַשִּׁירָ֥ה</span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּ֖את</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בַּיּ֣וֹם</span></span> <span class="hw" data-tip="הוּא · he (she or it); only expressed when emphatic or without a verb; also (intensively)...
+Art. + Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">הַה֑וּא</span> <span class="hl c-way"><span class="hw" data-tip="לָמַד · properly, to goad, i.e. (by implication) to teach (the rod being an Oriental incentive)
+Conj. + Piel wayyiqtol (waw-consecutive) 3ms + Pron. suf. 3fs
+Syntax: Mainline narrative wayyiqtol (Piel) advancing sequential action">וַֽיְלַמְּדָ֖הּ</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Noun (common) masc. pl. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּנֵ֥י</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵֽל</span></p>
+          <p class="il-en"><span class="il-vnum">31:22</span>That day, Moses wrote down this poem and taught it to the Israelites.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">23</span><span class="hl c-way"><span class="hw" data-tip="צָוָה · (intensively) to constitute, enjoin
+Conj. + Piel wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Piel) advancing sequential action">וַיְצַ֞ו</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="יְהוֹשׁוּעַ · Jehoshua (i.e. Joshua), the Jewish leader
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יְהוֹשֻׁ֣עַ</span> <span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בִּן</span> <span class="hw" data-tip="נוּן · Nun or Non, the father of Joshua
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">נ֗וּן</span> <span class="hl c-way"><span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיֹּאמֶר֮</span></span> <span class="hl c-vol"><span class="hw" data-tip="חָזַק · to fasten upon; hence, to seize, be strong (figuratively, courageous, causatively...
+Qal imperative 2ms
+Syntax: Volitional imperative (Qal) issuing direct covenant command">חֲזַ֣ק</span></span> <span class="hl c-vol"><span class="hw" data-tip="אָמַץ · to be alert, physically (on foot) or mentally (in courage)
+Conj. + Qal imperative 2ms
+Syntax: Volitional imperative (Qal) issuing direct covenant command">וֶֽאֱמָץ֒</span></span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֣י</span></span> <span class="hw" data-tip="אַתָּה · thou and thee, or (plural) ye and you
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">אַתָּ֗ה</span> <span class="hl c-stem"><span class="hw" data-tip="בּוֹא · to go or come (in a wide variety of applications)
+Hiphil imperfect (yiqtol) 2ms
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">תָּבִיא֙</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="בֵּן · a son (as a builder of the family name), in the widest sense (of literal and...
+Noun (common) masc. pl. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּנֵ֣י</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵ֔ל</span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אֶל</span> <span class="hl c-clue"><span class="hw" data-tip="אֶרֶץ · the earth (at large, or partitively a land)
+Art. + Noun (common) both sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הָאָ֖רֶץ</span></span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁר</span> <span class="hl c-stem"><span class="hw" data-tip="שָׁבַע · to seven oneself, i.e. swear (as if by repeating a declaration seven times)
+Niphal perfect (qatal) 1cs
+Syntax: Marked Niphal perfect (qatal) signaling causative, intensive, or passive nuance">נִשְׁבַּ֣עְתִּי</span></span> <span class="hw" data-tip="לָהֶ֑ם
+Prep. + Pron. suf. 3mp
+Syntax: Nominal or particle constituent in clause structure">לָהֶ֑ם</span> <span class="hw" data-tip="אָנֹכִי · I
+Conj. + Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">וְאָנֹכִ֖י</span> <span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Qal imperfect (yiqtol) 1cs
+Syntax: Qal imperfect (yiqtol) marking clause predicate">אֶֽהְיֶ֥ה</span> <span class="hw" data-tip="עִם · adverb or preposition, with (i.e. in conjunction with), in varied applications;...
+Prep. + Pron. suf. 2fs
+Syntax: Nominal or particle constituent in clause structure">עִמָּֽךְ</span></p>
+          <p class="il-en"><span class="il-vnum">31:23</span>And [God] charged Joshua son of Nun: “Be strong and resolute: for you shall bring the Israelites into the land that I promised them on oath, and I will be with you.”</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">24</span><span class="hl c-way"><span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Conj. + Qal wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Qal) advancing sequential action">וַיְהִ֣י</span></span> <span class="hl c-stem"><span class="hw" data-tip="כָּלָה · to end, whether intransitive (to cease, be finished, perish) or transitive (to...
+Prep. + Piel infinitive construct
+Syntax: Marked Piel infinitive construct signaling causative, intensive, or passive nuance">כְּכַלּ֣וֹת</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֗ה</span> <span class="hw" data-tip="כָּתַב · to grave, by implication, to write (describe, inscribe, prescribe, subscribe)
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לִכְתֹּ֛ב</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="דָּבָר · a word; by implication, a matter (as spoken of) or thing; adverbially, a cause
+Noun (common) masc. pl. cstr.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">דִּבְרֵ֥י</span></span> <span class="hl c-clue"><span class="hw" data-tip="תּוֹרָה · a precept or statute, especially the Decalogue or Pentateuch
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַתּוֹרָֽה</span></span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּ֖את</span> <span class="hw" data-tip="עַל · above, over, upon, or against (yet always in this last relation with a downward...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עַל</span> <span class="hw" data-tip="סֵפֶר · properly, writing (the art or a document); by implication, a book
+Noun (common) masc. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">סֵ֑פֶר</span> <span class="hw" data-tip="עַד · as far (or long, or much) as, whether of space (even unto) or time (during, while,...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עַ֖ד</span> <span class="hw" data-tip="תָּמַם · to complete, in a good or a bad sense, literal, or figurative, transitive or...
+Qal infinitive construct + Pron. suf. 3mp
+Syntax: Qal infinitive construct marking clause predicate">תֻּמָּֽם</span></p>
+          <p class="il-en"><span class="il-vnum">31:24</span>When Moses had put down in writing the words of this Teaching to the very end,</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">25</span><span class="hl c-way"><span class="hw" data-tip="צָוָה · (intensively) to constitute, enjoin
+Conj. + Piel wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Piel) advancing sequential action">וַיְצַ֤ו</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁה֙</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="לֵוִיִּי · a Levite or descendant of Levi
+Art. + Noun (common) masc. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">הַלְוִיִּ֔ם</span> <span class="hl c-disj"><span class="hw" data-tip="נָשָׂא · to lift, in a great variety of applications, literal and figurative, absolute and...
+Qal active participle mpc
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">נֹ֥שְׂאֵ֛י</span></span> <span class="hw" data-tip="אָרוֹן · a box
+Noun (common) both sg. cstr.
+Syntax: Construct-chain noun governing following genitive">אֲר֥וֹן</span> <span class="hl c-clue"><span class="hw" data-tip="בְּרִית · a compact (because made by passing between pieces of flesh)
+Noun (common) fem. sg. cstr.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בְּרִית</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֖ה</span></span> <span class="hw" data-tip="אָמַר · to say (used with great latitude)
+Prep. + Qal infinitive construct
+Syntax: Qal infinitive construct marking clause predicate">לֵאמֹֽר</span></p>
+          <p class="il-en"><span class="il-vnum">31:25</span>Moses charged the Levites who carried the Ark of the Covenant of GOD, saying:</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">26</span><span class="hl c-vol"><span class="hw" data-tip="לָקַח · to take (in the widest variety of applications)
+Qal infinitive absolute
+Syntax: Infinitive absolute (Qal) marking emphatic assertion or obligation">לָקֹ֗חַ</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֵ֣ת</span> <span class="hw" data-tip="סֵפֶר · properly, writing (the art or a document); by implication, a book
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">סֵ֤פֶר</span> <span class="hl c-clue"><span class="hw" data-tip="תּוֹרָה · a precept or statute, especially the Decalogue or Pentateuch
+Art. + Noun (common) fem. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַתּוֹרָה֙</span></span> <span class="hw" data-tip="זֶה · the masculine demonstrative pronoun, this or that
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֶּ֔ה</span> <span class="hl c-way"><span class="hw" data-tip="שׂוּם · to put (used in a great variety of applications, literal, figurative, inferentially,...
+Conj. + Qal weqatal (waw-consecutive) 2mp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְשַׂמְתֶּ֣ם</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 3ms
+Syntax: Marks definite accusative direct object">אֹת֔וֹ</span> <span class="hw" data-tip="צַד · a side; figuratively, an adversary
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">מִצַּ֛ד</span> <span class="hw" data-tip="אָרוֹן · a box
+Noun (common) both sg. cstr.
+Syntax: Construct-chain noun governing following genitive">אֲר֥וֹן</span> <span class="hl c-clue"><span class="hw" data-tip="בְּרִית · a compact (because made by passing between pieces of flesh)
+Noun (common) fem. sg. cstr.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">בְּרִית</span></span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֖ה</span></span> <span class="hl c-clue"><span class="hw" data-tip="אֱלֹהִים · gods in the ordinary sense; but specifically used (in the plural thus, especially...
+Noun (common) masc. pl. cstr. + Pron. suf. 2mp
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">אֱלֹהֵיכֶ֑ם</span></span> <span class="hl c-way"><span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Conj. + Qal weqatal (waw-consecutive) 3ms
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְהָֽיָה</span></span> <span class="hw" data-tip="שָׁם · there (transferring to time) then; often thither, or thence
+Adv.
+Syntax: Nominal or particle constituent in clause structure">שָׁ֥ם</span> <span class="hw" data-tip="בְּךָ֖
+Prep. + Pron. suf. 2ms
+Syntax: Nominal or particle constituent in clause structure">בְּךָ֖</span> <span class="hl c-clue"><span class="hw" data-tip="עֵד · concretely, a witness; abstractly, testimony; specifically, a recorder, i.e. prince
+Prep. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">לְעֵֽד</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:26</span>Take this book of Teaching and place it beside the Ark of the Covenant of the ETERNAL your God, and let it remain there as a witness against you.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">27</span><span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֣י</span></span> <span class="hw" data-tip="אָנֹכִי · I
+Pron. (personal)
+Syntax: Nominal or particle constituent in clause structure">אָנֹכִ֤י</span> <span class="hw" data-tip="יָדַע · to know (properly, to ascertain by seeing); used in a great variety of senses,...
+Qal perfect (qatal) 1cs
+Syntax: Qal perfect (qatal) marking clause predicate">יָדַ֨עְתִּי֙</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶֽת</span> <span class="hw" data-tip="מְרִי · bitterness, i.e. (figuratively) rebellion; concretely, bitter, or rebellious
+Noun (common) masc. sg. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">מֶרְיְךָ֔</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Conj. + Part. (direct object marker)
+Syntax: Marks definite accusative direct object">וְאֶֽת</span> <span class="hw" data-tip="עֹרֶף · the nape or back of the neck (as declining); hence, the back generally (whether...
+Noun (common) masc. sg. cstr. + Pron. suf. 2ms
+Syntax: Construct-chain noun governing following genitive">עָרְפְּךָ֖</span> <span class="hw" data-tip="קָשֶׁה · severe (in various applications)
+Art. + Adj.
+Syntax: Nominal or particle constituent in clause structure">הַקָּשֶׁ֑ה</span> <span class="hw" data-tip="הֵן · lo!; also (as expressing surprise) if
+Part. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הֵ֣ן</span> <span class="hw" data-tip="עוֹד · properly, iteration or continuance; used only adverbially (with or without...
+Prep. + Adv. + Pron. suf. 1cs
+Syntax: Nominal or particle constituent in clause structure">בְּעוֹדֶנִּי֩</span> <span class="hl c-clue"><span class="hw" data-tip="חַי · alive; hence, raw (flesh); fresh (plant, water, year), strong; also (as noun,...
+Adj.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">חַ֨י</span></span> <span class="hw" data-tip="עִם · adverb or preposition, with (i.e. in conjunction with), in varied applications;...
+Prep. + Pron. suf. 2mp
+Syntax: Nominal or particle constituent in clause structure">עִמָּכֶ֜ם</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Art. + Noun (common) masc. sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַיּ֗וֹם</span></span> <span class="hl c-disj"><span class="hw" data-tip="מָרָה · to be (causatively, make) bitter (or unpleasant); (figuratively) to rebel (or...
+Hiphil active participle mpa
+Syntax: Participial clause (Hiphil) marking ongoing state or characterizing subject">מַמְרִ֤ים</span></span> <span class="hw" data-tip="הָיָה · to exist, i.e. be or become, come to pass (always emphatic, and not a mere copula or...
+Qal perfect (qatal) 2mp
+Syntax: Qal perfect (qatal) marking clause predicate">הֱיִתֶם֙</span> <span class="hw" data-tip="עִם · adverb or preposition, with (i.e. in conjunction with), in varied applications;...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עִם</span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהֹוָ֔ה</span></span> <span class="hw" data-tip="אַף · meaning accession (used as an adverb or conjunction); also or yea; adversatively though
+Conj. + Adv.
+Syntax: Nominal or particle constituent in clause structure">וְאַ֖ף</span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּי</span></span> <span class="hw" data-tip="אַחַר · properly, the hind part; generally used as an adverb or conjunction, after (in...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אַחֲרֵ֥י</span> <span class="hl c-clue"><span class="hw" data-tip="מָוֶת · death (natural or violent); concretely, the dead, their place or state (hades);...
+Noun (common) masc. sg. cstr. + Pron. suf. 1cs
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">מוֹתִֽי</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:27</span>Well I know how defiant and stiffnecked you are: even now, while I am still alive in your midst, you have been defiant toward GOD; how much more, then, when I am dead!</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">28</span><span class="hl c-vol"><span class="hw" data-tip="קָהַל · to convoke
+Hiphil imperative 2mp
+Syntax: Volitional imperative (Hiphil) issuing direct covenant command">הַקְהִ֧ילוּ</span></span> <span class="hw" data-tip="אֵל · near, with or among; often in general, to
+Prep. + Pron. suf. 1cs
+Syntax: Nominal or particle constituent in clause structure">אֵלַ֛י</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hw" data-tip="זָקֵן · old
+Adj.
+Syntax: Nominal or particle constituent in clause structure">זִקְנֵ֥י</span> <span class="hw" data-tip="שֵׁבֶט · a scion, i.e. (literally) a stick (for punishing, writing, fighting, ruling,...
+Noun (common) masc. pl. cstr. + Pron. suf. 2mp
+Syntax: Construct-chain noun governing following genitive">שִׁבְטֵיכֶ֖ם</span> <span class="hl c-disj"><span class="hw" data-tip="שֹׁטֵר · properly, a scribe, i.e. (by analogy or implication) an official superintendent or...
+Conj. + Qal active participle mpc + Pron. suf. 2mp
+Syntax: Participial clause (Qal) marking ongoing state or characterizing subject">וְשֹׁטְרֵיכֶ֑ם</span></span> <span class="hl c-vol"><span class="hw" data-tip="דָבַר · perhaps properly, to arrange; but used figuratively (of words), to speak; rarely (in...
+Conj. + Piel cohortative 1cs
+Syntax: Volitional cohortative (Piel) expressing exhortation or wish">וַאֲדַבְּרָ֣ה</span></span> <span class="hw" data-tip="אֹזֶן · broadness. i.e. (concrete) the ear (from its form in man)
+Prep. + Noun (common) fem. du. cstr. + Pron. suf. 3mp
+Syntax: Construct-chain noun governing following genitive">בְאָזְנֵיהֶ֗ם</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֵ֚ת</span> <span class="hl c-clue"><span class="hw" data-tip="דָּבָר · a word; by implication, a matter (as spoken of) or thing; adverbially, a cause
+Art. + Noun (common) masc. pl. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַדְּבָרִ֣ים</span></span> <span class="hw" data-tip="אֵלֶּה · these or those
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הָאֵ֔לֶּה</span> <span class="hl c-vol"><span class="hw" data-tip="עוּד · to duplicate or repeat; by implication, to protest, testify (as by reiteration);...
+Conj. + Hiphil cohortative 1cs
+Syntax: Volitional cohortative (Hiphil) expressing exhortation or wish">וְאָעִ֣ידָה</span></span> <span class="hw" data-tip="בָּ֔ם
+Prep. + Pron. suf. 3mp
+Syntax: Nominal or particle constituent in clause structure">בָּ֔ם</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="שָׁמַיִם · the sky (as aloft; the dual perhaps alluding to the visible arch in which the clouds...
+Art. + Noun (common) masc. pl. abs.
+Syntax: Nominal or particle constituent in clause structure">הַשָּׁמַ֖יִם</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Conj. + Part. (direct object marker)
+Syntax: Marks definite accusative direct object">וְאֶת</span> <span class="hl c-clue"><span class="hw" data-tip="אֶרֶץ · the earth (at large, or partitively a land)
+Art. + Noun (common) both sg. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הָאָֽרֶץ</span></span></p>
+          <p class="il-en"><span class="il-vnum">31:28</span>Gather to me all the elders of your tribes and your officials, that I may speak all these words to them and that I may call heaven and earth to witness against them.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">29</span><span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּ֣י</span></span> <span class="hw" data-tip="יָדַע · to know (properly, to ascertain by seeing); used in a great variety of senses,...
+Qal perfect (qatal) 1cs
+Syntax: Qal perfect (qatal) marking clause predicate">יָדַ֗עְתִּי</span> <span class="hw" data-tip="אַחַר · properly, the hind part; generally used as an adverb or conjunction, after (in...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">אַחֲרֵ֤י</span> <span class="hl c-clue"><span class="hw" data-tip="מָוֶת · death (natural or violent); concretely, the dead, their place or state (hades);...
+Noun (common) masc. sg. cstr. + Pron. suf. 1cs
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">מוֹתִי֙</span></span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּֽי</span></span> <span class="hl c-vol"><span class="hw" data-tip="שָׁחַת · to decay, i.e. (causatively) ruin (literally or figuratively)
+Hiphil infinitive absolute
+Syntax: Infinitive absolute (Hiphil) marking emphatic assertion or obligation">הַשְׁחֵ֣ת</span></span> <span class="hl c-stem"><span class="hw" data-tip="שָׁחַת · to decay, i.e. (causatively) ruin (literally or figuratively)
+Hiphil imperfect (yiqtol) 2mp + Paragogic nun
+Syntax: Marked Hiphil imperfect (yiqtol) signaling causative, intensive, or passive nuance">תַּשְׁחִת֔וּן</span></span> <span class="hl c-way"><span class="hw" data-tip="סוּר · to turn off (literally or figuratively)
+Conj. + Qal weqatal (waw-consecutive) 2mp
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְסַרְתֶּ֣ם</span></span> <span class="hw" data-tip="מִן · properly, a part of; hence (prepositionally), from or out of in many senses
+Prep.
+Syntax: Nominal or particle constituent in clause structure">מִן</span> <span class="hw" data-tip="דֶּרֶךְ · a road (as trodden); figuratively, a course of life or mode of action, often adverb
+Art. + Noun (common) both sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הַדֶּ֔רֶךְ</span> <span class="hw" data-tip="אֲשֶׁר · who, which, what, that; also (as an adverb and a conjunction) when, where, how,...
+Part. (relative)
+Syntax: Nominal or particle constituent in clause structure">אֲשֶׁ֥ר</span> <span class="hl c-stem"><span class="hw" data-tip="צָוָה · (intensively) to constitute, enjoin
+Piel perfect (qatal) 1cs
+Syntax: Marked Piel perfect (qatal) signaling causative, intensive, or passive nuance">צִוִּ֖יתִי</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 2mp
+Syntax: Marks definite accusative direct object">אֶתְכֶ֑ם</span> <span class="hl c-way"><span class="hw" data-tip="קָרָא · to encounter, whether accidentally or in a hostile manner
+Conj. + Qal weqatal (waw-consecutive) 3fs
+Syntax: Prescriptive/consecutive weqatal (Qal) advancing covenant stipulation">וְקָרָ֨את</span></span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker) + Pron. suf. 2mp
+Syntax: Marks definite accusative direct object">אֶתְכֶ֤ם</span> <span class="hw" data-tip="רַע · bad or (as noun) evil (natural or moral)
+Art. + Noun (common) fem. sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הָֽרָעָה֙</span> <span class="hw" data-tip="אַחֲרִית · the last or end, hence, the future; also posterity
+Prep. + Noun (common) fem. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּאַחֲרִ֣ית</span> <span class="hl c-clue"><span class="hw" data-tip="יוֹם · a day (as the warm hours), whether literal (from sunrise to sunset, or from one...
+Art. + Noun (common) masc. pl. abs.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">הַיָּמִ֔ים</span></span> <span class="hl c-disj"><span class="hw" data-tip="כִּי · (by implication) very widely used as a relative conjunction or adverb (as below);...
+Conj.
+Syntax: Disjunctive/casuistic ki or im clause introducing legal condition or motivation">כִּֽי</span></span> <span class="hw" data-tip="עָשָׂה · to do or make, in the broadest sense and widest application
+Qal imperfect (yiqtol) 2mp
+Syntax: Qal imperfect (yiqtol) marking clause predicate">תַעֲשׂ֤וּ</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hw" data-tip="רַע · bad or (as noun) evil (natural or moral)
+Art. + Adj.
+Syntax: Nominal or particle constituent in clause structure">הָרַע֙</span> <span class="hw" data-tip="עַיִן · an eye (literally or figuratively); by analogy, a fountain (as the eye of the landscape)
+Prep. + Noun (common) both du. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּעֵינֵ֣י</span> <span class="hl c-clue"><span class="hw" data-tip="יְהֹוָה · (the) self-Existent or Eternal; Jeho-vah, Jewish national name of God
+Proper noun
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">יְהוָ֔ה</span></span> <span class="hl c-stem"><span class="hw" data-tip="כַּעַס · to trouble; by implication, to grieve, rage, be indignant
+Prep. + Hiphil infinitive construct + Pron. suf. 3ms
+Syntax: Marked Hiphil infinitive construct signaling causative, intensive, or passive nuance">לְהַכְעִיס֖וֹ</span></span> <span class="hw" data-tip="מַעֲשֶׂה · an action (good or bad); generally, a transaction; abstractly, activity; by...
+Prep. + Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּמַעֲשֵׂ֥ה</span> <span class="hw" data-tip="יָד · a hand (the open one [indicating power, means, direction, etc.], in distinction from...
+Noun (common) both du. cstr. + Pron. suf. 2mp
+Syntax: Construct-chain noun governing following genitive">יְדֵיכֶֽם</span></p>
+          <p class="il-en"><span class="il-vnum">31:29</span>For I know that, when I am dead, you will act wickedly and turn away from the path that I enjoined upon you, and that in time to come misfortune will befall you for having done evil in GOD’s sight and provoking anger by your deeds.</p>
+        </div>
+        <div class="il-row">
+          <p class="il-he" dir="rtl" lang="he"><span class="vnum">30</span><span class="hl c-way"><span class="hw" data-tip="דָבַר · perhaps properly, to arrange; but used figuratively (of words), to speak; rarely (in...
+Conj. + Piel wayyiqtol (waw-consecutive) 3ms
+Syntax: Mainline narrative wayyiqtol (Piel) advancing sequential action">וַיְדַבֵּ֣ר</span></span> <span class="hw" data-tip="מֹשֶׁה · Mosheh, the Israelite lawgiver
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">מֹשֶׁ֗ה</span> <span class="hw" data-tip="אֹזֶן · broadness. i.e. (concrete) the ear (from its form in man)
+Prep. + Noun (common) fem. du. cstr.
+Syntax: Construct-chain noun governing following genitive">בְּאָזְנֵי֙</span> <span class="hw" data-tip="כֹּל · properly, the whole; hence, all, any or every (in the singular only, but often in a...
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">כָּל</span> <span class="hw" data-tip="קָהָל · assemblage (usually concretely)
+Noun (common) masc. sg. cstr.
+Syntax: Construct-chain noun governing following genitive">קְהַ֣ל</span> <span class="hw" data-tip="יִשְׂרָאֵל · he will rule as God; Jisraël, a symbolical name of Jacob; also (typically) of his...
+Proper noun
+Syntax: Nominal or particle constituent in clause structure">יִשְׂרָאֵ֔ל</span> <span class="hw" data-tip="אֵת · properly, self (but generally used to point out more definitely the object of a verb...
+Part. (direct object marker)
+Syntax: Marks definite accusative direct object">אֶת</span> <span class="hl c-clue"><span class="hw" data-tip="דָּבָר · a word; by implication, a matter (as spoken of) or thing; adverbially, a cause
+Noun (common) masc. pl. cstr.
+Syntax: Key Deuteronomy Leitwort or covenant-treaty thematic term">דִּבְרֵ֥י</span></span> <span class="hw" data-tip="שִׁיר · a song; abstractly, singing
+Art. + Noun (common) both sg. abs.
+Syntax: Nominal or particle constituent in clause structure">הַשִּׁירָ֖ה</span> <span class="hw" data-tip="זֹאת · this (often used adverb)
+Art. + Pron. (demonstrative)
+Syntax: Nominal or particle constituent in clause structure">הַזֹּ֑את</span> <span class="hw" data-tip="עַד · as far (or long, or much) as, whether of space (even unto) or time (during, while,...
+Prep.
+Syntax: Nominal or particle constituent in clause structure">עַ֖ד</span> <span class="hw" data-tip="תָּמַם · to complete, in a good or a bad sense, literal, or figurative, transitive or...
+Qal infinitive construct + Pron. suf. 3mp
+Syntax: Qal infinitive construct marking clause predicate">תֻּמָּֽם</span></p>
+          <p class="il-en"><span class="il-vnum">31:30</span>Then Moses recited the words of the following poem to the very end, in the hearing of the whole congregation of Israel.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="commentary-layout">
+      <div class="commentary-main">
+        <h3>Setting &amp; Literary Movement</h3>
+        <p>The entrance of the Tent of Meeting, where YHWH appears in the pillar of cloud to commission Joshua directly and reveal Israel&#x27;s inevitable future infidelity, followed by Moses&#x27; archival deposition of the Torah scroll and assembly of the elders to hear the Song of Ha&#x27;azinu.</p>
+        <h3>Verse-by-Verse Exposition</h3>
+        <p><span class="vref">31:14–18</span>The narrative shifts from public address to a sobering theophany at the Tent of Meeting, where YHWH descends in the pillar of cloud (vv. 14–15), recalling the wilderness encounters of Exodus 33:9–10 and Numbers 12:5. Before commissioning Joshua, YHWH delivers an unvarnished prognosis of Israel&#x27;s future: once Moses sleeps with his ancestors, the people will prostitute themselves (zanah) after the foreign gods of Canaan, forsake YHWH, and break the covenant. The divine response is articulated through an emphatic infinitive absolute construction, haster astir panai (&#x27;I will surely hide my face&#x27;, v. 18), signifying the judicial withdrawal of protective favor rather than capricious abandonment. When calamities overtake the nation, Israel will be forced to diagnose its own suffering as the consequence of divine absence (&#x27;Is it not because our God is not in our midst that these evils have found us?&#x27;). The passage deliberately tempers triumphalist expectations of conquest with a realistic anthropology of covenantal fragility.</p>
+        <p><span class="vref">31:19–23</span>To counter the amnesia of prosperity, YHWH commands Moses and Joshua (note the plural imperative kitvu, &#x27;write&#x27;, which Ramban interprets as elevating Joshua into prophetic partnership during Moses&#x27; lifetime) to compose and teach a song that will serve as a perpetual legal witness (ed) against Israel. Unlike prose statutes stored in an archive, poetry lodges itself in oral memory and cannot be erased from the mouths of future descendants (v. 21). Moses promptly writes the song and teaches it to the Israelites on that very day (v. 22), demonstrating urgent obedience. The section culminates in YHWH&#x27;s direct commissioning of Joshua (v. 23), repeating the formula &#x27;be strong and resolute&#x27; and confirming that the divine promise of presence (&#x27;I will be with you&#x27;) now rests upon Moses&#x27; successor.</p>
+        <p><span class="vref">31:24–30</span>When Moses finishes inscribing the words of the Torah in a scroll &#x27;to their very end&#x27; (ad tummam), he instructs the Levites who carry the ark to place the scroll &#x27;beside the ark of the covenant of YHWH&#x27; (mitsad aron berit YHWH, v. 26). This placement mirrors ancient Near Eastern practices of depositing treaty tablets before the footstool of the deity as legal evidence in a cosmic court. Moses&#x27; candid assessment of Israel&#x27;s stubbornness (&#x27;while I am still alive with you today you have been rebellious; how much more after my death&#x27;, v. 27) explains why both scroll and song must function as prosecutorial witnesses. Summoning the tribal elders and officers, Moses invokes heaven and earth as permanent, incorruptible witnesses (v. 28) and prepares to recite the entire Song of Moses into the hearing of the full assembly (v. 30).</p>
+      </div>
+      <aside class="marginalia">
+        <div class="marginalia-block">
+          <h4>Beside or Inside the Ark (b. Bava Batra 14a–b)</h4>
+          <p>Rashi on Deuteronomy 31:26 records a famous Tannaitic dispute from b. Bava Batra 14b regarding the phrase mitsad aron (&#x27;at the side of the ark&#x27;). Rabbi Meir maintained that the scroll rested inside the ark alongside the stone tablets, whereas Rabbi Judah argued that a small shelf projected from the exterior side of the ark to hold the scroll, preserving the distinct sanctity of the Decalogue tablets within.</p>
+        </div>
+        <div class="marginalia-block">
+          <h4>Source-Critical and Literary Convergence in Chapter 31</h4>
+          <p>Critical scholarship (as surveyed by Jeffrey H. Tigay in Excursus 29 of the JPS Deuteronomy commentary) observes distinct narrative threads in Deuteronomy 31, notably the alternating commissioning scenes (vv. 7–8, 14–15, 23) and the dual witnesses of the Torah scroll (vv. 9, 24–26) and the Song (vv. 19–22, 30). In its canonical form, this literary interleaving binds military succession, archival law, and oral poetry into a unified safeguard against covenantal collapse.</p>
+        </div>
+      </aside>
+    </div>
+
+    <blockquote class="theology">YHWH foresees Israel&#x27;s post-conquest apostasy yet refuses to abandon the covenant, embedding both the archived Torah scroll and an unforgettable witness song into Israel&#x27;s corporate memory to expose infidelity and prepare the path for return.</blockquote>
+  </section>
+
+  <section id="sources" class="sec">
+    <div class="grid">
+      <div class="col-10">
+        <h2>Primary Texts &amp; Critical Bibliography</h2>
+        <ol class="sources-list">
+          <li>Primary &amp; Textual Witnesses: Masoretic Text (Westminster Leningrad Codex / OSHB) and Revised JPS Tanakh; Septuaginta (LXX); Samaritan Pentateuch; Dead Sea Scrolls (4QDeut^b, 4QDeut^c); Targum Onkelos; Babylonian Talmud (b. Chagigah, b. Bava Batra); Sifrei Devarim; Rashi, Ramban, Ibn Ezra, and Sforno on Deuteronomy 31.</li>
+          <li>Critical Deuteronomy Commentaries ([OT] Deuteronomy Corpus): Jeffrey H. Tigay (The JPS Torah Commentary: Deuteronomy, 1996); Richard D. Nelson (Deuteronomy: A Commentary, OTL, 2002); Jack R. Lundbom (Deuteronomy: A Commentary, 2013); Peter C. Craigie (The Book of Deuteronomy, NICOT, 1976); Daniel I. Block (Deuteronomy, NIVAC, 2012); J. Gordon McConville (Deuteronomy, AOTC, 2002).</li>
+          <li>ANE Treaty &amp; Rabbinic Monographs ([BG] JPS &amp; [BG] ANE Corpus): Moshe Weinfeld (Deuteronomy and the Deuteronomic School, 1972); Kenneth A. Kitchen &amp; Paul J. N. Lawrence (Treaty, Law and Covenant in the Ancient Near East); Reuven Hammer (A Year with the Sages, JPS, 2019).</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</div>
+<script>
+(function() {
+  var dock = document.getElementById("parashah-dock");
+  if (!dock) return;
+  var items = Array.prototype.slice.call(dock.querySelectorAll(".dock-item"));
+  var dividers = Array.prototype.slice.call(dock.querySelectorAll(".dock-divider"));
+  var tip = document.getElementById("dock-floating-tip");
+  var btnLeft = document.getElementById("dock-prev");
+  var btnRight = document.getElementById("dock-next");
+  var pills = Array.prototype.slice.call(document.querySelectorAll(".book-pill"));
+  var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var rafId = null;
+  var pointerX = null;
+  var activeItem = null;
+
+  dock.classList.add("js-dock-active");
+
+  function centerCurrent(instant) {
+    var cur = dock.querySelector(".dock-item.is-current:not(.is-hidden)");
+    if (!cur) return;
+    var target = cur.offsetLeft - (dock.clientWidth / 2) + (cur.offsetWidth / 2);
+    if (instant) {
+      var prev = dock.style.scrollBehavior;
+      dock.style.scrollBehavior = "auto";
+      dock.scrollLeft = Math.max(0, target);
+      dock.style.scrollBehavior = prev || "";
+    } else {
+      dock.scrollTo({ left: Math.max(0, target), behavior: "smooth" });
+    }
+  }
+  centerCurrent(true);
+
+  function updateMagnification() {
+    rafId = null;
+    if (reducedMotion || pointerX === null) return;
+    var sigma = 82;
+    var maxAdd = 0.38;
+    for (var i = 0; i < items.length; i++) {
+      var el = items[i];
+      if (el.classList.contains("is-hidden")) continue;
+      var rect = el.getBoundingClientRect();
+      var cx = rect.left + rect.width / 2;
+      var d = pointerX - cx;
+      var boost = maxAdd * Math.exp(-(d * d) / (2 * sigma * sigma));
+      if (boost < 0.008) {
+        el.style.transform = "";
+        el.style.marginLeft = "";
+        el.style.marginRight = "";
+      } else {
+        var scale = 1 + boost;
+        var lift = -(boost * 16);
+        var spread = boost * 18;
+        el.style.transform = "translateY(" + lift.toFixed(2) + "px) scale(" + scale.toFixed(3) + ")";
+        el.style.marginLeft = spread.toFixed(1) + "px";
+        el.style.marginRight = spread.toFixed(1) + "px";
+      }
+    }
+    if (activeItem && tip) {
+      var r = activeItem.getBoundingClientRect();
+      var tx = Math.max(120, Math.min(window.innerWidth - 120, r.left + r.width / 2));
+      tip.style.left = tx + "px";
+      tip.style.top = (r.bottom + 10) + "px";
+    }
+  }
+
+  function resetDock() {
+    pointerX = null;
+    activeItem = null;
+    if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+    for (var i = 0; i < items.length; i++) {
+      items[i].style.transform = "";
+      items[i].style.marginLeft = "";
+      items[i].style.marginRight = "";
+    }
+    if (tip) tip.classList.remove("visible");
+  }
+
+  dock.addEventListener("pointermove", function(e) {
+    if (e.pointerType === "touch") return;
+    pointerX = e.clientX;
+    if (!rafId) rafId = requestAnimationFrame(updateMagnification);
+  });
+
+  dock.addEventListener("pointerleave", resetDock);
+
+  for (var j = 0; j < items.length; j++) {
+    (function(el) {
+      el.addEventListener("pointerenter", function(e) {
+        if (e.pointerType === "touch") return;
+        activeItem = el;
+        if (!tip) return;
+        var num = el.getAttribute("data-num") || "";
+        var title = el.getAttribute("data-title") || "";
+        var he = el.getAttribute("data-he") || "";
+        var ref = el.getAttribute("data-ref") || "";
+        tip.innerHTML = (num ? num + " · " : "") + title +
+          (he ? '<span class="tip-he">' + he + '</span>' : "") +
+          (ref ? '<span class="tip-ref">' + ref + '</span>' : "");
+        var r = el.getBoundingClientRect();
+        var tx = Math.max(120, Math.min(window.innerWidth - 120, r.left + r.width / 2));
+        tip.style.left = tx + "px";
+        tip.style.top = (r.bottom + 10) + "px";
+        tip.classList.add("visible");
+      });
+      el.addEventListener("pointerleave", function() {
+        if (activeItem === el) {
+          activeItem = null;
+          if (tip) tip.classList.remove("visible");
+        }
+      });
+    })(items[j]);
+  }
+
+  dock.addEventListener("wheel", function(e) {
+    if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+      e.preventDefault();
+      dock.scrollLeft += e.deltaY * 1.15;
+    }
+  }, { passive: false });
+
+  if (btnLeft) btnLeft.addEventListener("click", function() {
+    dock.scrollBy({ left: -360, behavior: "smooth" });
+  });
+  if (btnRight) btnRight.addEventListener("click", function() {
+    dock.scrollBy({ left: 360, behavior: "smooth" });
+  });
+
+  function applyBookFilter(book) {
+    for (var i = 0; i < pills.length; i++) {
+      pills[i].classList.toggle("active", pills[i].getAttribute("data-filter") === book);
+    }
+    for (var k = 0; k < items.length; k++) {
+      var b = items[k].getAttribute("data-book");
+      var show = (book === "all" || b === "home" || b === book);
+      items[k].classList.toggle("is-hidden", !show);
+    }
+    for (var d = 0; d < dividers.length; d++) {
+      dividers[d].classList.toggle("is-hidden", book !== "all");
+    }
+    resetDock();
+    if (book === "all") {
+      centerCurrent(false);
+    } else {
+      dock.scrollTo({ left: 0, behavior: "smooth" });
+    }
+  }
+
+  for (var p = 0; p < pills.length; p++) {
+    (function(btn) {
+      btn.addEventListener("click", function() {
+        applyBookFilter(btn.getAttribute("data-filter"));
+      });
+    })(pills[p]);
+  }
+})();
+</script>
+</body>
+</html>
